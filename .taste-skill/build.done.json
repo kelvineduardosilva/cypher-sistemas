@@ -1,0 +1,11 @@
+{
+ "page": null,
+ "url": "http://127.0.0.1:4173/",
+ "root": null,
+ "kind": "software",
+ "category": "custom business websites",
+ "primary": "Request a website quote",
+ "rounds": 3,
+ "start": "2026-11-30T20:27:46.293Z",
+ "by": "gate.mjs --start"
+}

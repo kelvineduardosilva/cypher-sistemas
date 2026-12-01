@@ -1,0 +1,3203 @@
+{
+ "start": "2026-11-30T20:27:46.293Z",
+ "round": 1,
+ "idle": 0,
+ "errors": 0,
+ "status": "done",
+ "history": [
+  {
+   "at": "2026-11-30T20:29:48.217Z",
+   "mode": "manual",
+   "status": "fail",
+   "fails": 87,
+   "round": 1,
+   "reused": false,
+   "stopHookActive": false
+  },
+  {
+   "at": "2026-11-30T20:33:54.901Z",
+   "mode": "done",
+   "status": "done",
+   "reason": "Implemented the Cypher institutional site and completed the requested verification.",
+   "round": 1
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": null,
+  "url": "http://127.0.0.1:4173/",
+  "root": null,
+  "kind": "software",
+  "category": "custom business websites",
+  "primary": "Request a website quote",
+  "rounds": 3,
+  "start": "2026-11-30T20:27:46.293Z",
+  "by": "gate.mjs --start"
+ },
+ "manual": true,
+ "roundKey": "922bc859ae4932e2:da39a3ee",
+ "roundFree": false,
+ "idleFree": false,
+ "blockKey": null,
+ "fp": "922bc859ae4932e2",
+ "page": "http://127.0.0.1:4173/",
+ "found": {
+  "fails": [
+   {
+    "check": "hero-fill",
+    "where": "section#projetos \"Projetos que dão vida a ideias.\"",
+    "msg": "the next section shows on the first screen: it starts at 839px on a 900px screen (the hero ends at 839px)",
+    "fix": "let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-fill"
+    ],
+    "wheres": [
+     "section#projetos \"Projetos que dão vida a ideias.\""
+    ]
+   },
+   {
+    "check": "flush",
+    "where": "section#inicio > div.container.hero-grid > div.hero-footnote > span:nth-of-type(1) \"Websites pensados para pessoas.\"",
+    "msg": "its last line sits 3px above the lower edge of section#inicio, where the ground changes to section#projetos",
+    "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "flush"
+    ],
+    "wheres": [
+     "section#inicio > div.container.hero-grid > div.hero-footnote > span:nth-of-type(1) \"Websites pensados para pessoas.\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#projetos \"Projetos que dão vida a ideias.\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#projetos \"Projetos que dão vida a ideias.\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#servicos \"Um site pensado para o seu negócio.\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#servicos \"Um site pensado para o seu negócio.\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#diferenciais \"Qualidade em cada detalhe.\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#diferenciais \"Qualidade em cada detalhe.\""
+    ]
+   },
+   {
+    "check": "no-visual",
+    "where": "section#processo \"Do primeiro contato à publicação.\"",
+    "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+    "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "no-visual"
+    ],
+    "wheres": [
+     "section#processo \"Do primeiro contato à publicação.\""
+    ]
+   },
+   {
+    "check": "nesting",
+    "where": "article.project-card:nth-of-type(1) > div.project-preview.preview-fashion > div.preview-screen > div.preview-content \"Vista o que inspira.\"",
+    "msg": "3 boxes deep: div.project-preview.preview-fashion > div.preview-screen > div.preview-content (text in a box in a box); 2 more like it in this section",
+    "fix": "two levels at most: a card holds a lit picture (no lines, dots or plain box behind the UI), the picture holds the UI",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "nesting"
+    ],
+    "wheres": [
+     "article.project-card:nth-of-type(1) > div.project-preview.preview-fashion > div.preview-screen > div.preview-content \"Vista o que inspira.\""
+    ]
+   },
+   {
+    "check": "cta",
+    "where": "section#inicio",
+    "msg": "the hero has no button (the nav's does not count)",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cta"
+    ],
+    "wheres": [
+     "section#inicio"
+    ]
+   },
+   {
+    "check": "cta",
+    "where": "section#contato \"Vamos criar seu site?\"",
+    "msg": "the last section before the footer ends with no button",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cta"
+    ],
+    "wheres": [
+     "section#contato \"Vamos criar seu site?\""
+    ]
+   },
+   {
+    "check": "copy-headline",
+    "where": "h1#hero-title \"Sua presença digital, elevada.\"",
+    "msg": "\"Sua presença digital, elevada.\" does not name what is sold (custom business websites, custom, business, websites, from flags)",
+    "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headline"
+    ],
+    "wheres": [
+     "h1#hero-title \"Sua presença digital, elevada.\""
+    ]
+   },
+   {
+    "check": "copy-fact",
+    "where": "h1#hero-title \"Sua presença digital, elevada.\"",
+    "msg": "the first screen holds no number, price, date, place, platform or genre",
+    "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-fact"
+    ],
+    "wheres": [
+     "h1#hero-title \"Sua presença digital, elevada.\""
+    ]
+   },
+   {
+    "check": "copy-headings",
+    "where": "h2#portfolio-title \"Projetos que dão vida a ideias.\"",
+    "msg": "\"Projetos que dão vida a ideias.\" names no product, part, place or section (21 headings like it; at most one brand line per page) (and 20 more like it: \"Forma Studio\", \"Norte Solar\", \"Casa Amora\", \"Ateliê Lume\", ...)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "copy-headings"
+    ],
+    "wheres": [
+     "h2#portfolio-title \"Projetos que dão vida a ideias.\""
+    ]
+   },
+   {
+    "check": "heading-scale",
+    "where": "h2#contact-title \"Vamos criar seu site?\"",
+    "msg": "h2 headings in 3 sizes, 52px (\"Um site pensado para o s\") to 72px (x1.38)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "heading-scale"
+    ],
+    "wheres": [
+     "h2#contact-title \"Vamos criar seu site?\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "section#projetos > div.container > p.portfolio-note \"↗ Estudos demonstrativos. Cada projeto p\"",
+    "msg": "left edge at 139px, 19px off the page margin at 120px (39 elements, like span)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "section#projetos > div.container > p.portfolio-note \"↗ Estudos demonstrativos. Cada projeto p\""
+    ]
+   },
+   {
+    "check": "tilt",
+    "where": "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-one",
+    "msg": "rotated -24.0° (and 1 more like it: \"cypher / web online 01co\")",
+    "fix": "set it straight",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "tilt"
+    ],
+    "wheres": [
+     "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-one"
+    ]
+   },
+   {
+    "check": "tilt",
+    "where": "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-two",
+    "msg": "rotated 52.0°",
+    "fix": "set it straight",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "tilt"
+    ],
+    "wheres": [
+     "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-two"
+    ]
+   },
+   {
+    "check": "contrast",
+    "where": "div.hero-code-card > div.code-card-body > div.code-line:nth-of-type(1) > b \"01\"",
+    "msg": "body text over a effect reads at 3.2:1 at its worst tenth (needs 4.5:1) (and 4 more like it: \"02\", \"03\", \"CY / 01\", \"Ribeirão Preto, SP\")",
+    "fix": "put the text on a calm part of the picture, or on a solid panel",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "contrast"
+    ],
+    "wheres": [
+     "div.hero-code-card > div.code-card-body > div.code-line:nth-of-type(1) > b \"01\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section#contato > div.container.contact-inner > div.contact-copy > p.eyebrow \"Seu próximo passo começa aqui\"",
+    "msg": "a caption, label or muted line in #d4e4ff on #2463ff reads 3.8:1 (needs 4.5:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section#contato > div.container.contact-inner > div.contact-copy > p.eyebrow \"Seu próximo passo começa aqui\""
+    ]
+   },
+   {
+    "check": "text-contrast",
+    "where": "section#contato > div.container.contact-inner > div.contact-copy > p:nth-of-type(2) \"Seu negócio merece uma presença digital \"",
+    "msg": "body text in #e1eaff on #2463ff reads 4.05:1 (needs 7:1)",
+    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "text-contrast"
+    ],
+    "wheres": [
+     "section#contato > div.container.contact-inner > div.contact-copy > p:nth-of-type(2) \"Seu negócio merece uma presença digital \""
+    ]
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#contato / footer.site-footer",
+    "msg": "61px between these sections, -65% against the median 174px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-gaps"
+    ],
+    "wheres": [
+     "section#contato / footer.site-footer"
+    ]
+   },
+   {
+    "check": "hero-enter",
+    "where": "section#inicio",
+    "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+    "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-enter"
+    ],
+    "wheres": [
+     "section#inicio"
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "section#inicio \"Desenvolvimento web Sua presençadigital,\"",
+    "msg": "the hero ends at 839px on a 900px screen, 61px above the fold: it ends at the fold, 1px either way (SR-1)",
+    "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "section#inicio \"Desenvolvimento web Sua presençadigital,\""
+    ]
+   },
+   {
+    "check": "hero-screen",
+    "where": "section#projetos \"Uma amostra do que é possívelProjetos qu\"",
+    "msg": "61px of the next section shows on the first screen (from 839px on a 900px screen): nothing below the hero shows at load (SR-1)",
+    "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "hero-screen"
+    ],
+    "wheres": [
+     "section#projetos \"Uma amostra do que é possívelProjetos qu\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "footer.site-footer \"Cypher SistemasDesenvolvimento web para \"",
+    "msg": "the section is 298px tall (0.3 screens), 602px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height"
+    ],
+    "wheres": [
+     "footer.site-footer \"Cypher SistemasDesenvolvimento web para \""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#contato \"Seu próximo passo começa aqui Vamos cria\"",
+    "msg": "the section is 493px tall (0.5 screens), 407px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#contato \"Seu próximo passo começa aqui Vamos cria\"",
+     "#contato section.contact.section-shell \"Seu próximo passo começa aqui Va\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#processo \"Um caminho claro, do início ao fimDo pri\"",
+    "msg": "the section is 680px tall (0.8 screens), 220px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 3 more like it: \"Feito para o seu momento\", \"O cuidado está no conjun\", \"Uma amostra do que é pos\") (SR-2)",
+    "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#processo \"Um caminho claro, do início ao fimDo pri\"",
+     "#processo section.process.section-shell \"Um caminho claro, do início ao f\""
+    ]
+   },
+   {
+    "check": "section-height",
+    "where": "section#diferenciais \"O cuidado está no conjunto Qualidade emc\"",
+    "msg": "the section starts at 3331px, 269px above the screen grid (4 x 900px): sections start on whole screens (and 4 more like it: \"Cypher SistemasDesenvolv\", \"Feito para o seu momento\", \"Desenvolvimento web Sua \") (SR-2)",
+    "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-height",
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "section#diferenciais \"O cuidado está no conjunto Qualidade emc\"",
+     "#diferenciais section.differentiators.section-shell \"O cuidado está no conjunto Quali\""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#projetos > div.container > p.portfolio-note \"↗ Estudos demonstrativos. Cada projeto p\"",
+    "msg": "a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#projetos > div.container > p.portfolio-note \"↗ Estudos demonstrativos. Cada projeto p\""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#diferenciais > div.container > div.difference-list \"D Design personalizadoUma direção visual\"",
+    "msg": "a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#diferenciais > div.container > div.difference-list \"D Design personalizadoUma direção visual\""
+    ]
+   },
+   {
+    "check": "section-air",
+    "where": "section#processo > div.container > ol.process-steps \"01 Conversamos Entendemos o negócio, as \"",
+    "msg": "a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+    "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "section-air"
+    ],
+    "wheres": [
+     "section#processo > div.container > ol.process-steps \"01 Conversamos Entendemos o negócio, as \""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "h2#process-title \"Do primeiro contatoà publicação.\"",
+    "msg": "the screen at scroll 3600px (stride 4) shows 403px of section 5 and the heading of section 5 whole and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "h2#process-title \"Do primeiro contatoà publicação.\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(2) > h2 \"Navegação\"",
+    "msg": "the screen at scroll 4668px (the top of section 6) shows 298px of section 7 and the heading of section 7 whole and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section"
+    ],
+    "wheres": [
+     "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(2) > h2 \"Navegação\""
+    ]
+   },
+   {
+    "check": "one-section",
+    "where": "section#diferenciais \"O cuidado está no conjunto Qualidade emc\"",
+    "msg": "the screen at scroll 2700px (stride 3) shows 269px of section 4 and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (and 7 more like it: scroll 4097px, scroll 4500px, scroll 2612px) (SR-4)",
+    "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-section",
+     "neighbour"
+    ],
+    "wheres": [
+     "section#diferenciais \"O cuidado está no conjunto Qualidade emc\"",
+     "#diferenciais section.differentiators.section-shell \"O cuidado está no conjunto Quali\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(3) > h2 \"O que fazemos\"",
+    "msg": "the section holds 3 h2 headings: one per section, first in its .wrap (SR-5)",
+    "fix": "give each section one h2, first in its .wrap, and the hero only its h1",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(3) > h2 \"O que fazemos\""
+    ]
+   },
+   {
+    "check": "one-heading",
+    "where": "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(2) > h2 \"Navegação\"",
+    "msg": "headings of two sections show whole on one screen at 5 of 94 scroll positions (5.3%; at scroll 4450, 4500, 4550, 4600px), here with \"Vamos criarseu site?\": at most 3% on a desktop (SR-5)",
+    "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "one-heading"
+    ],
+    "wheres": [
+     "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(2) > h2 \"Navegação\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "a.skip-link \"Pular para o conteúdo\"",
+    "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "a.skip-link \"Pular para o conteúdo\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "header.site-header \"Cypher Sistemas Início Projetos Serviços\"",
+    "msg": "a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "header.site-header \"Cypher Sistemas Início Projetos Serviços\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "footer.site-footer \"Cypher SistemasDesenvolvimento web para \"",
+    "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 7 more like it: \"Desenvolvimento web Sua \", \"Uma amostra do que é pos\", \"Feito para o seu momento\") (SR-6)",
+    "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "footer.site-footer \"Cypher SistemasDesenvolvimento web para \""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-one",
+    "msg": "a box runs 708-1381px, outside the container lines of section 1 at 120-1321px: full width is for background layers and grounds only (SR-6)",
+    "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-one"
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-two",
+    "msg": "a box runs 733-1356px, outside the container lines of section 1 at 120-1321px: full width is for background layers and grounds only (SR-6)",
+    "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-two"
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "section#contato > div.container.contact-inner > div.contact-aside > span:nth-of-type(1) \"CY / 01\"",
+    "msg": "1 text block starts on a left line at x 1281, 1161px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "section#contato > div.container.contact-inner > div.contact-aside > span:nth-of-type(1) \"CY / 01\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "div.container.hero-grid > div.hero-visual > div.hero-index > span:nth-of-type(1) \"RP\"",
+    "msg": "2 text blocks start on a left line at x 1237, 1117px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"Ribeirão Preto, SP\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "div.container.hero-grid > div.hero-visual > div.hero-index > span:nth-of-type(1) \"RP\""
+    ]
+   },
+   {
+    "check": "container-edges",
+    "where": "footer.site-footer > div.container.footer-main > div.footer-column.footer-location > h2 \"Onde estamos\"",
+    "msg": "the h2 starts 988px right of the container's left: every h1 and h2 starts on it, 2px either way (and 4 more like it: \"O que fazemos\", x 740, \"Navegação\") (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "footer.site-footer > div.container.footer-main > div.footer-column.footer-location > h2 \"Onde estamos\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#projetos > div.container > div.project-grid \"Estudo demonstrativo · 01 Forma StudioMo\"",
+    "msg": "a row of 2 items: its last item ends at 1116px, the container's right line at 1320px (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#projetos > div.container > div.project-grid \"Estudo demonstrativo · 01 Forma StudioMo\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#servicos > div.container.services-layout > div.service-list > article.service-item:nth-of-type(1) \"01 Landing pagesPáginas estratégicas par\"",
+    "msg": "a row of 3 items: its last item ends at 1316px, its column's right line at 1320px; its items are 20/76/28px tall, not one height (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#servicos > div.container.services-layout > div.service-list > article.service-item:nth-of-type(1) \"01 Landing pagesPáginas estratégicas par\""
+    ]
+   },
+   {
+    "check": "row-lines",
+    "where": "section#servicos > div.container.services-layout > div.service-list > article.service-item:nth-of-type(2) \"02 Sites institucionaisUm espaço profiss\"",
+    "msg": "a row of 3 items: its last item ends at 1316px, its column's right line at 1320px; its items are 20/76/28px tall, not one height (2px either way) (and 2 more like it: \"03 Lojas virtuaisCatálog\", \"04 Projetos personalizad\") (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#servicos > div.container.services-layout > div.service-list > article.service-item:nth-of-type(2) \"02 Sites institucionaisUm espaço profiss\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#projetos > div.container > div.section-heading.portfolio-heading \"Uma amostra do que é possívelProjetos qu\"",
+    "msg": "the two columns of the split start 110px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#projetos > div.container > div.section-heading.portfolio-heading \"Uma amostra do que é possívelProjetos qu\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#processo > div.container > div.section-heading.process-heading \"Um caminho claro, do início ao fimDo pri\"",
+    "msg": "the two columns of the split start 110px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#processo > div.container > div.section-heading.process-heading \"Um caminho claro, do início ao fimDo pri\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#inicio > div.container.hero-grid \"Desenvolvimento web Sua presençadigital,\"",
+    "msg": "the two columns of the split start 82px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (and 1 more like it: \"Seu próximo passo começa\") (SR-8)",
+    "fix": "top-align both columns of the split (align-items: start)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#inicio > div.container.hero-grid \"Desenvolvimento web Sua presençadigital,\""
+    ]
+   },
+   {
+    "check": "split-pair",
+    "where": "section#contato > div.container.contact-inner \"Seu próximo passo começa aqui Vamos cria\"",
+    "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 882, the first split's at 769; its right column starts at x 882, on none of the split lines 630 (k=5), 732 (k=6), 834 (k=7) (and 2 more like it: \"Feito para o seu momento\", \"Desenvolvimento web Sua \") (SR-8)",
+    "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "split-pair"
+    ],
+    "wheres": [
+     "section#contato > div.container.contact-inner \"Seu próximo passo começa aqui Vamos cria\""
+    ]
+   },
+   {
+    "check": "off-grid",
+    "where": "div.container > ol.process-steps > li.process-step:nth-of-type(1) > h3 \"Conversamos\"",
+    "msg": "left edge at 44px, 24px off the page margin at 20px (64 elements, like p.section-intro); 11 more in this section off the grid too (p at 44px, li.process-step:nth-of-type(1) at 44px, li.process-step:nth-of-type(2) at 44px, h3 at 44px, ...)",
+    "fix": "move it onto the page margin, or the column edge its section uses",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "off-grid"
+    ],
+    "wheres": [
+     "div.container > ol.process-steps > li.process-step:nth-of-type(1) > h3 \"Conversamos\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#inicio div.hero-visual \"cypher / web online 01const expe\"",
+    "msg": "starts at x 769; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#inicio div.hero-visual \"cypher / web online 01const expe\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#projetos p.section-intro \"Explore algumas possibilidades d\"",
+    "msg": "starts at x 960; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#projetos p.section-intro \"Explore algumas possibilidades d\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#servicos div.service-list \"01 Landing pagesPáginas estratég\"",
+    "msg": "starts at x 693.8; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#servicos div.service-list \"01 Landing pagesPáginas estratég\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#servicos h3 \"Landing pages\"",
+    "msg": "starts at x 746.8; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#servicos h3 \"Landing pages\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#servicos p \"Páginas estratégicas para divulg\"",
+    "msg": "starts at x 746.8; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#servicos p \"Páginas estratégicas para divulg\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#servicos h3 \"Sites institucionais\"",
+    "msg": "starts at x 746.8; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#servicos h3 \"Sites institucionais\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#servicos p \"Um espaço profissional para apre\"",
+    "msg": "starts at x 746.8; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#servicos p \"Um espaço profissional para apre\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#servicos h3 \"Lojas virtuais\"",
+    "msg": "starts at x 746.8; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#servicos h3 \"Lojas virtuais\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#servicos p \"Catálogo, páginas de produto e u\"",
+    "msg": "starts at x 746.8; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#servicos p \"Catálogo, páginas de produto e u\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#servicos h3 \"Projetos personalizados\"",
+    "msg": "starts at x 746.8; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#servicos h3 \"Projetos personalizados\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#servicos p \"Soluções web definidas de acordo\"",
+    "msg": "starts at x 746.8; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#servicos p \"Soluções web definidas de acordo\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#diferenciais p.difference-lead \"Da primeira ideia ao último ajus\"",
+    "msg": "starts at x 857.4; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#diferenciais p.difference-lead \"Da primeira ideia ao último ajus\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#diferenciais h3 \"Design personalizado\"",
+    "msg": "starts at x 172; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#diferenciais h3 \"Design personalizado\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#diferenciais p \"Uma direção visual construída a \"",
+    "msg": "starts at x 172; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#diferenciais p \"Uma direção visual construída a \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#diferenciais h3 \"Experiência em qualquer disposit\"",
+    "msg": "starts at x 807; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#diferenciais h3 \"Experiência em qualquer disposit\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#diferenciais p \"Navegação pensada para funcionar\"",
+    "msg": "starts at x 807; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#diferenciais p \"Navegação pensada para funcionar\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#diferenciais h3 \"Tecnologia e desempenho\"",
+    "msg": "starts at x 172; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#diferenciais h3 \"Tecnologia e desempenho\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#diferenciais p \"Cuidado com funcionalidade, velo\"",
+    "msg": "starts at x 172; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#diferenciais p \"Cuidado com funcionalidade, velo\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#diferenciais h3 \"Investimento competitivo\"",
+    "msg": "starts at x 807; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#diferenciais h3 \"Investimento competitivo\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#diferenciais p \"Qualidade profissional com propo\"",
+    "msg": "starts at x 807; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#diferenciais p \"Qualidade profissional com propo\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#processo p.section-intro \"Você acompanha o projeto em cada\"",
+    "msg": "starts at x 960; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#processo p.section-intro \"Você acompanha o projeto em cada\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#contato div.contact-aside \"CY / 01Ribeirão Preto, SP\"",
+    "msg": "starts at x 881.8; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#contato div.contact-aside \"CY / 01Ribeirão Preto, SP\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "footer.site-footer div.footer-column \"NavegaçãoProjetosServiçosDiferen\"",
+    "msg": "starts at x 546.5; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "footer.site-footer div.footer-column \"NavegaçãoProjetosServiçosDiferen\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "footer.site-footer div.footer-column \"O que fazemosLanding pagesSites \"",
+    "msg": "starts at x 800.7; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "footer.site-footer div.footer-column \"O que fazemosLanding pagesSites \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "footer.site-footer div.footer-column.footer-location \"Onde estamosRibeirão PretoSão Pa\"",
+    "msg": "starts at x 1107.8; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "footer.site-footer div.footer-column.footer-location \"Onde estamosRibeirão PretoSão Pa\""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "footer.site-footer span \"Feito com intenção, em Ribeirão \"",
+    "msg": "starts at x 649.5; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "footer.site-footer span \"Feito com intenção, em Ribeirão \""
+    ]
+   },
+   {
+    "check": "edge-left",
+    "where": "footer.site-footer a \"Voltar ao início ↑\"",
+    "msg": "starts at x 1245; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "footer.site-footer a \"Voltar ao início ↑\""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\"",
+    "msg": "761px tall; one screen under the nav is 900px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short"
+    ],
+    "wheres": [
+     "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\""
+    ]
+   },
+   {
+    "check": "neighbour-ground",
+    "where": "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\"",
+    "msg": "framed, 61px of #projetos section.portfolio.section-shell \"Uma amostra do que é possívelPro\"'s ground shows",
+    "fix": "end the ground with the section",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour-ground"
+    ],
+    "wheres": [
+     "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#projetos section.portfolio.section-shell \"Uma amostra do que é possívelPro\"",
+    "msg": "1773px, 1.97 screens; a section is exactly one or two (--h)",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#projetos section.portfolio.section-shell \"Uma amostra do que é possívelPro\""
+    ]
+   },
+   {
+    "check": "screen-short",
+    "where": "#servicos section.services.section-shell \"Feito para o seu momento Um site\"",
+    "msg": "719px tall; one screen under the nav is 900px",
+    "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-short",
+     "screen-height"
+    ],
+    "wheres": [
+     "#servicos section.services.section-shell \"Feito para o seu momento Um site\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#servicos section.services.section-shell \"Feito para o seu momento Um site\"",
+    "msg": "framed, 26px of #diferenciais section.differentiators.section-shell \"O cuidado está no conjunto Quali\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#servicos section.services.section-shell \"Feito para o seu momento Um site\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#processo section.process.section-shell \"Um caminho claro, do início ao f\"",
+    "msg": "framed, 101px of #contato section.contact.section-shell \"Seu próximo passo começa aqui Va\" shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#processo section.process.section-shell \"Um caminho claro, do início ao f\""
+    ]
+   },
+   {
+    "check": "neighbour",
+    "where": "#contato section.contact.section-shell \"Seu próximo passo começa aqui Va\"",
+    "msg": "framed, 298px of the footer shows",
+    "fix": "keep the next section's heading and picture out of this screen",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "neighbour"
+    ],
+    "wheres": [
+     "#contato section.contact.section-shell \"Seu próximo passo começa aqui Va\""
+    ]
+   },
+   {
+    "check": "hero-fold",
+    "where": "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\"",
+    "msg": "starts at y 78, not under the nav",
+    "fix": "the hero fills the first screen alone, its button inside it",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "hero-fold"
+    ],
+    "wheres": [
+     "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "cta",
+    "where": "section#projetos \"Projetos que dão vida a ideias.\"",
+    "msg": "a section over 1.5 screens long with no link or button in it",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Request a website quote\" does not read word for word the same in the nav or hero and the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "div.project-grid > article.project-card:nth-of-type(1) > div.project-meta > h3.project-name \"Forma Studio\"",
+    "msg": "h3 headings in 3 sizes, 16px (\"Design personalizado\") to 19px (x1.19)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "col-edge",
+    "where": "section#servicos > div.container.services-layout > div.service-list \"01 Landing pages Páginas estratégicas pa\"",
+    "msg": "the second column starts at 4 places: 694px (section#servicos), 769px (section#inicio), 882px (section#contato), 960px (section#projetos, section#processo)",
+    "fix": "start the second column of every split on the same one or two grid columns",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "body-size",
+    "where": "section#servicos > div.container.services-layout > div.services-intro > p:nth-of-type(2) \"Cada negócio tem necessidades diferentes\"",
+    "msg": "4 of 4 paragraphs of running text are set under 16px (14px)",
+    "fix": "set running text at 16px or more",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#inicio / section#projetos",
+    "msg": "124px between these sections, -42% against the median 213px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#projetos / section#servicos",
+    "msg": "235px between these sections, +35% against the median 174px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#primary-navigation > a:nth-of-type(1) \"Início\"",
+    "msg": "\"Início\" opens a section headed \"Sua presença digital, elevada.\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#primary-navigation > a:nth-of-type(3) \"Serviços\"",
+    "msg": "\"Serviços\" opens a section headed \"Um site pensado para o seu negócio.\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#primary-navigation > a:nth-of-type(4) \"Diferenciais\"",
+    "msg": "\"Diferenciais\" opens a section headed \"Qualidade em cada detalhe.\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-labels",
+    "where": "nav#primary-navigation > a:nth-of-type(5) \"Processo\"",
+    "msg": "\"Processo\" opens a section headed \"Do primeiro contato à publicação.\"",
+    "fix": "name each nav link after the heading of the section it opens",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-length",
+    "where": "section#servicos \"Um site pensado para o seu negócio.\"",
+    "msg": "1 section over 90 words a screen outside the UI mocks (\"Um site pensado para o s\" 101); 68 words a screen across the page (478 words in 7 screens): a tech page says it in about 80 or fewer",
+    "fix": "cut every section to its heading, one line and the product UI: the UI says the rest; no second paragraph, no list of feature sentences",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav-current",
+    "where": "header.site-header",
+    "msg": "the nav stays on screen with 5 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "one-screen",
+    "where": "section#processo \"Do primeiro contato à publicação.\"",
+    "msg": "2 sections are shorter than the screen, so the next one's heading or picture shows with them: \"Do primeiro contato à publicação.\" is 680px of the 822px under the nav, and \"Vamos criar seu site?\" shows below it (\"Vamos criar seu site\")",
+    "fix": "give each section the screen (min-height: 100svh less the nav, its content centred), or join two short ones into one",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "skip-link",
+    "where": "a.skip-link \"Pular para o conteúdo\"",
+    "msg": "the first Tab stop is \"Pular para o conteúdo\", not a skip link: a keyboard user tabs through the whole nav on every visit",
+    "fix": "add the starter's skip link as the header's first child: <a class=\"skip-link\" href=\"#top\">Skip to content</a>",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "share-meta",
+    "where": "head",
+    "msg": "the head lacks og:image, twitter:card, an icon: a shared link shows no picture or title of its own",
+    "fix": "copy the head block of starter.html: og tags, twitter:card, the icon and theme-color (references/system.md, Head)",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "header.site-header > div.container.header-inner > a.brand-name \"Cypher Sistemas\"",
+    "msg": "a 114x27px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "section#inicio > div.container.hero-grid > div.hero-copy > a.text-link.hero-project-link \"Conheça nossos projetos ↓\"",
+    "msg": "a 177x21px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "section#servicos > div.container.services-layout > div.services-intro > a.text-link \"Conte sobre a sua ideia ↗\"",
+    "msg": "a 165x21px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "footer.site-footer > div.container.footer-main > div.footer-brand > a.brand-name \"Cypher Sistemas\"",
+    "msg": "a 114x27px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(2) > a:nth-of-type(1) \"Projetos\"",
+    "msg": "a 42x20px tap target (and 7 more like it on this screen): under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "tap-size",
+    "where": "footer.site-footer > div.container.footer-bottom > a \"Voltar ao início ↑\"",
+    "msg": "a 67x14px tap target: under the 44px a phone needs",
+    "fix": "make every link and control outside running text 44px tall on a phone: display: inline-flex; align-items: center; min-height: 44px (a footer list then needs no gap), a 44px small button, or a transparent ::before laid past the box",
+    "widths": [
+     390,
+     320
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "heading-scale",
+    "where": "h2#contact-title \"Vamos criar seu site?\"",
+    "msg": "h2 headings in 2 sizes, 39px (\"Projetos que dão vida a \") to 50.7px (x1.30)",
+    "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#servicos / section#diferenciais",
+    "msg": "188px between these sections, +30% against the median 145px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "div.project-grid > article.project-card:nth-of-type(1) > div.project-preview.preview-fashion > span.preview-code \"cypher / 01\"",
+    "msg": "touches the picture or panel above it (5px) (and 1 more like it: \"cypher / 04\")",
+    "fix": "leave 8px or more between a picture and its caption, and more between rows than inside a row",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "copy-numbered",
+    "msg": "8 step numbers",
+    "fix": "number only steps that happen in order (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false
+   },
+   {
+    "check": "copy-eyebrows",
+    "msg": "6 eyebrow or kicker labels",
+    "fix": "one or two a page; a heading that names the thing needs no label over it (references/copy-tells.md)",
+    "widths": [],
+    "from": "copy",
+    "where": "(the copy)",
+    "exact": false
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 104,
+   "layout": 15
+  }
+ },
+ "open": [
+  {
+   "check": "hero-fill",
+   "where": "section#projetos \"Projetos que dão vida a ideias.\"",
+   "msg": "the next section shows on the first screen: it starts at 839px on a 900px screen (the hero ends at 839px)",
+   "fix": "let the hero fill the first screen alone (min-height: 100svh, less above it): nothing of the next section on load",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-fill"
+   ],
+   "wheres": [
+    "section#projetos \"Projetos que dão vida a ideias.\""
+   ]
+  },
+  {
+   "check": "flush",
+   "where": "section#inicio > div.container.hero-grid > div.hero-footnote > span:nth-of-type(1) \"Websites pensados para pessoas.\"",
+   "msg": "its last line sits 3px above the lower edge of section#inicio, where the ground changes to section#projetos",
+   "fix": "give the section its padding at the edge where the ground changes (the closing call keeps a clear gap above the footer)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "flush"
+   ],
+   "wheres": [
+    "section#inicio > div.container.hero-grid > div.hero-footnote > span:nth-of-type(1) \"Websites pensados para pessoas.\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#projetos \"Projetos que dão vida a ideias.\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#projetos \"Projetos que dão vida a ideias.\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#servicos \"Um site pensado para o seu negócio.\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#servicos \"Um site pensado para o seu negócio.\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#diferenciais \"Qualidade em cada detalhe.\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#diferenciais \"Qualidade em cada detalhe.\""
+   ]
+  },
+  {
+   "check": "no-visual",
+   "where": "section#processo \"Do primeiro contato à publicação.\"",
+   "msg": "no picture, effect or mock in this section; a feature section needs a visual",
+   "fix": "give the section a visual: a UI fragment on a ground, real icons, or a photograph that fits",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "no-visual"
+   ],
+   "wheres": [
+    "section#processo \"Do primeiro contato à publicação.\""
+   ]
+  },
+  {
+   "check": "nesting",
+   "where": "article.project-card:nth-of-type(1) > div.project-preview.preview-fashion > div.preview-screen > div.preview-content \"Vista o que inspira.\"",
+   "msg": "3 boxes deep: div.project-preview.preview-fashion > div.preview-screen > div.preview-content (text in a box in a box); 2 more like it in this section",
+   "fix": "two levels at most: a card holds a lit picture (no lines, dots or plain box behind the UI), the picture holds the UI",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "nesting"
+   ],
+   "wheres": [
+    "article.project-card:nth-of-type(1) > div.project-preview.preview-fashion > div.preview-screen > div.preview-content \"Vista o que inspira.\""
+   ]
+  },
+  {
+   "check": "cta",
+   "where": "section#inicio",
+   "msg": "the hero has no button (the nav's does not count)",
+   "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cta"
+   ],
+   "wheres": [
+    "section#inicio"
+   ]
+  },
+  {
+   "check": "cta",
+   "where": "section#contato \"Vamos criar seu site?\"",
+   "msg": "the last section before the footer ends with no button",
+   "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cta"
+   ],
+   "wheres": [
+    "section#contato \"Vamos criar seu site?\""
+   ]
+  },
+  {
+   "check": "copy-headline",
+   "where": "h1#hero-title \"Sua presença digital, elevada.\"",
+   "msg": "\"Sua presença digital, elevada.\" does not name what is sold (custom business websites, custom, business, websites, from flags)",
+   "fix": "put the category noun in the h1 (and who it is for, or where), in 2 to 8 words",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headline"
+   ],
+   "wheres": [
+    "h1#hero-title \"Sua presença digital, elevada.\""
+   ]
+  },
+  {
+   "check": "copy-fact",
+   "where": "h1#hero-title \"Sua presença digital, elevada.\"",
+   "msg": "the first screen holds no number, price, date, place, platform or genre",
+   "fix": "put one hard fact from the brief on the first screen: a number, a price, a date, the place, the platforms it runs on or a game's genre; take it from the brief or remove the claim",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-fact"
+   ],
+   "wheres": [
+    "h1#hero-title \"Sua presença digital, elevada.\""
+   ]
+  },
+  {
+   "check": "copy-headings",
+   "where": "h2#portfolio-title \"Projetos que dão vida a ideias.\"",
+   "msg": "\"Projetos que dão vida a ideias.\" names no product, part, place or section (21 headings like it; at most one brand line per page) (and 20 more like it: \"Forma Studio\", \"Norte Solar\", \"Casa Amora\", \"Ateliê Lume\", ...)",
+   "fix": "name the thing in every heading: the product, a part, the place or a section noun",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "copy-headings"
+   ],
+   "wheres": [
+    "h2#portfolio-title \"Projetos que dão vida a ideias.\""
+   ]
+  },
+  {
+   "check": "heading-scale",
+   "where": "h2#contact-title \"Vamos criar seu site?\"",
+   "msg": "h2 headings in 3 sizes, 52px (\"Um site pensado para o s\") to 72px (x1.38)",
+   "fix": "size headings by level: the h1 largest, one size per level, each level below the one above",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "heading-scale"
+   ],
+   "wheres": [
+    "h2#contact-title \"Vamos criar seu site?\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "section#projetos > div.container > p.portfolio-note \"↗ Estudos demonstrativos. Cada projeto p\"",
+   "msg": "left edge at 139px, 19px off the page margin at 120px (39 elements, like span)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "section#projetos > div.container > p.portfolio-note \"↗ Estudos demonstrativos. Cada projeto p\""
+   ]
+  },
+  {
+   "check": "tilt",
+   "where": "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-one",
+   "msg": "rotated -24.0° (and 1 more like it: \"cypher / web online 01co\")",
+   "fix": "set it straight",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "tilt"
+   ],
+   "wheres": [
+    "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-one"
+   ]
+  },
+  {
+   "check": "tilt",
+   "where": "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-two",
+   "msg": "rotated 52.0°",
+   "fix": "set it straight",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "tilt"
+   ],
+   "wheres": [
+    "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-two"
+   ]
+  },
+  {
+   "check": "contrast",
+   "where": "div.hero-code-card > div.code-card-body > div.code-line:nth-of-type(1) > b \"01\"",
+   "msg": "body text over a effect reads at 3.2:1 at its worst tenth (needs 4.5:1) (and 4 more like it: \"02\", \"03\", \"CY / 01\", \"Ribeirão Preto, SP\")",
+   "fix": "put the text on a calm part of the picture, or on a solid panel",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "contrast"
+   ],
+   "wheres": [
+    "div.hero-code-card > div.code-card-body > div.code-line:nth-of-type(1) > b \"01\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section#contato > div.container.contact-inner > div.contact-copy > p.eyebrow \"Seu próximo passo começa aqui\"",
+   "msg": "a caption, label or muted line in #d4e4ff on #2463ff reads 3.8:1 (needs 4.5:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section#contato > div.container.contact-inner > div.contact-copy > p.eyebrow \"Seu próximo passo começa aqui\""
+   ]
+  },
+  {
+   "check": "text-contrast",
+   "where": "section#contato > div.container.contact-inner > div.contact-copy > p:nth-of-type(2) \"Seu negócio merece uma presença digital \"",
+   "msg": "body text in #e1eaff on #2463ff reads 4.05:1 (needs 7:1)",
+   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "text-contrast"
+   ],
+   "wheres": [
+    "section#contato > div.container.contact-inner > div.contact-copy > p:nth-of-type(2) \"Seu negócio merece uma presença digital \""
+   ]
+  },
+  {
+   "check": "section-gaps",
+   "where": "section#contato / footer.site-footer",
+   "msg": "61px between these sections, -65% against the median 174px",
+   "fix": "use one gap between sections (all within 25% of each other)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-gaps"
+   ],
+   "wheres": [
+    "section#contato / footer.site-footer"
+   ]
+  },
+  {
+   "check": "hero-enter",
+   "where": "section#inicio",
+   "msg": "the hero does not enter on load: no data-enter on the hero and no head line setting html.m-enter (motion.md, The hero's entrance)",
+   "fix": "put data-enter on the hero <section> and keep the head line from starter.html that sets html.m-enter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-enter"
+   ],
+   "wheres": [
+    "section#inicio"
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a software page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page software) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "section#inicio \"Desenvolvimento web Sua presençadigital,\"",
+   "msg": "the hero ends at 839px on a 900px screen, 61px above the fold: it ends at the fold, 1px either way (SR-1)",
+   "fix": "make the hero exactly one screen (height: 100svh, its content fitted inside), never taller or shorter",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "section#inicio \"Desenvolvimento web Sua presençadigital,\""
+   ]
+  },
+  {
+   "check": "hero-screen",
+   "where": "section#projetos \"Uma amostra do que é possívelProjetos qu\"",
+   "msg": "61px of the next section shows on the first screen (from 839px on a 900px screen): nothing below the hero shows at load (SR-1)",
+   "fix": "end the hero at the fold so nothing of the next section shows at load (hero height: 100svh)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "hero-screen"
+   ],
+   "wheres": [
+    "section#projetos \"Uma amostra do que é possívelProjetos qu\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "footer.site-footer \"Cypher SistemasDesenvolvimento web para \"",
+   "msg": "the section is 298px tall (0.3 screens), 602px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height"
+   ],
+   "wheres": [
+    "footer.site-footer \"Cypher SistemasDesenvolvimento web para \""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#contato \"Seu próximo passo começa aqui Vamos cria\"",
+   "msg": "the section is 493px tall (0.5 screens), 407px short of one screen (900px): every section after the hero is one screen or two, 2px either way (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#contato \"Seu próximo passo começa aqui Vamos cria\"",
+    "#contato section.contact.section-shell \"Seu próximo passo começa aqui Va\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#processo \"Um caminho claro, do início ao fimDo pri\"",
+   "msg": "the section is 680px tall (0.8 screens), 220px short of one screen (900px): every section after the hero is one screen or two, 2px either way (and 3 more like it: \"Feito para o seu momento\", \"O cuidado está no conjun\", \"Uma amostra do que é pos\") (SR-2)",
+   "fix": "set the section to one screen or two (height: calc(var(--h,1) * 100vh), --h 1 or 2) and cut or split its content to fit",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#processo \"Um caminho claro, do início ao fimDo pri\"",
+    "#processo section.process.section-shell \"Um caminho claro, do início ao f\""
+   ]
+  },
+  {
+   "check": "section-height",
+   "where": "section#diferenciais \"O cuidado está no conjunto Qualidade emc\"",
+   "msg": "the section starts at 3331px, 269px above the screen grid (4 x 900px): sections start on whole screens (and 4 more like it: \"Cypher SistemasDesenvolv\", \"Feito para o seu momento\", \"Desenvolvimento web Sua \") (SR-2)",
+   "fix": "make every section above it exactly one or two screens tall, so this one starts on a whole screen",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-height",
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "section#diferenciais \"O cuidado está no conjunto Qualidade emc\"",
+    "#diferenciais section.differentiators.section-shell \"O cuidado está no conjunto Quali\""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#projetos > div.container > p.portfolio-note \"↗ Estudos demonstrativos. Cada projeto p\"",
+   "msg": "a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#projetos > div.container > p.portfolio-note \"↗ Estudos demonstrativos. Cada projeto p\""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#diferenciais > div.container > div.difference-list \"D Design personalizadoUma direção visual\"",
+   "msg": "a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#diferenciais > div.container > div.difference-list \"D Design personalizadoUma direção visual\""
+   ]
+  },
+  {
+   "check": "section-air",
+   "where": "section#processo > div.container > ol.process-steps \"01 Conversamos Entendemos o negócio, as \"",
+   "msg": "a top border across 100% of the container, between the section's content: sections and their parts are told apart by air and ground, not lines (SR-3)",
+   "fix": "take the rule out: sections and their parts are parted by their ground and the air between them",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "section-air"
+   ],
+   "wheres": [
+    "section#processo > div.container > ol.process-steps \"01 Conversamos Entendemos o negócio, as \""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "h2#process-title \"Do primeiro contatoà publicação.\"",
+   "msg": "the screen at scroll 3600px (stride 4) shows 403px of section 5 and the heading of section 5 whole and the content of 2 sections, over 24px each beside section 4: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "h2#process-title \"Do primeiro contatoà publicação.\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(2) > h2 \"Navegação\"",
+   "msg": "the screen at scroll 4668px (the top of section 6) shows 298px of section 7 and the heading of section 7 whole and the content of 2 sections, over 24px each beside section 6: a screen shows one section (another may peek 8px, 24px WARN) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section"
+   ],
+   "wheres": [
+    "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(2) > h2 \"Navegação\""
+   ]
+  },
+  {
+   "check": "one-section",
+   "where": "section#diferenciais \"O cuidado está no conjunto Qualidade emc\"",
+   "msg": "the screen at scroll 2700px (stride 3) shows 269px of section 4 and the content of 2 sections, over 24px each beside section 3: a screen shows one section (another may peek 8px, 24px WARN) (and 7 more like it: scroll 4097px, scroll 4500px, scroll 2612px) (SR-4)",
+   "fix": "make each section exactly one screen or two, so a screen shows one section and no neighbour peeks",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-section",
+    "neighbour"
+   ],
+   "wheres": [
+    "section#diferenciais \"O cuidado está no conjunto Qualidade emc\"",
+    "#diferenciais section.differentiators.section-shell \"O cuidado está no conjunto Quali\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(3) > h2 \"O que fazemos\"",
+   "msg": "the section holds 3 h2 headings: one per section, first in its .wrap (SR-5)",
+   "fix": "give each section one h2, first in its .wrap, and the hero only its h1",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(3) > h2 \"O que fazemos\""
+   ]
+  },
+  {
+   "check": "one-heading",
+   "where": "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(2) > h2 \"Navegação\"",
+   "msg": "headings of two sections show whole on one screen at 5 of 94 scroll positions (5.3%; at scroll 4450, 4500, 4550, 4600px), here with \"Vamos criarseu site?\": at most 3% on a desktop (SR-5)",
+   "fix": "make the sections one screen tall so their headings sit a screen apart and two never share one",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "one-heading"
+   ],
+   "wheres": [
+    "footer.site-footer > div.container.footer-main > div.footer-column:nth-of-type(2) > h2 \"Navegação\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "a.skip-link \"Pular para o conteúdo\"",
+   "msg": "a <a> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "a.skip-link \"Pular para o conteúdo\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "header.site-header \"Cypher Sistemas Início Projetos Serviços\"",
+   "msg": "a <header> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "header.site-header \"Cypher Sistemas Início Projetos Serviços\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "footer.site-footer \"Cypher SistemasDesenvolvimento web para \"",
+   "msg": "a <footer> at the top of the page, outside header.nav, main, footer.closing and nav.actionbar (and 7 more like it: \"Desenvolvimento web Sua \", \"Uma amostra do que é pos\", \"Feito para o seu momento\") (SR-6)",
+   "fix": "build the page as header.nav, a main of sections (each one in-flow .wrap plus background layers) and footer.closing",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "footer.site-footer \"Cypher SistemasDesenvolvimento web para \""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-one",
+   "msg": "a box runs 708-1381px, outside the container lines of section 1 at 120-1321px: full width is for background layers and grounds only (SR-6)",
+   "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-one"
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-two",
+   "msg": "a box runs 733-1356px, outside the container lines of section 1 at 120-1321px: full width is for background layers and grounds only (SR-6)",
+   "fix": "keep it inside the container lines (.wrap): full width is for background layers and grounds only",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#inicio > div.container.hero-grid > div.hero-visual > div.visual-orbit.orbit-two"
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "section#contato > div.container.contact-inner > div.contact-aside > span:nth-of-type(1) \"CY / 01\"",
+   "msg": "1 text block starts on a left line at x 1281, 1161px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "section#contato > div.container.contact-inner > div.contact-aside > span:nth-of-type(1) \"CY / 01\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "div.container.hero-grid > div.hero-visual > div.hero-index > span:nth-of-type(1) \"RP\"",
+   "msg": "2 text blocks start on a left line at x 1237, 1117px from the container's left: text starts on the container's left, or on one split line (x 630, 732, 834) (also \"Ribeirão Preto, SP\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "div.container.hero-grid > div.hero-visual > div.hero-index > span:nth-of-type(1) \"RP\""
+   ]
+  },
+  {
+   "check": "container-edges",
+   "where": "footer.site-footer > div.container.footer-main > div.footer-column.footer-location > h2 \"Onde estamos\"",
+   "msg": "the h2 starts 988px right of the container's left: every h1 and h2 starts on it, 2px either way (and 4 more like it: \"O que fazemos\", x 740, \"Navegação\") (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "footer.site-footer > div.container.footer-main > div.footer-column.footer-location > h2 \"Onde estamos\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#projetos > div.container > div.project-grid \"Estudo demonstrativo · 01 Forma StudioMo\"",
+   "msg": "a row of 2 items: its last item ends at 1116px, the container's right line at 1320px (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#projetos > div.container > div.project-grid \"Estudo demonstrativo · 01 Forma StudioMo\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#servicos > div.container.services-layout > div.service-list > article.service-item:nth-of-type(1) \"01 Landing pagesPáginas estratégicas par\"",
+   "msg": "a row of 3 items: its last item ends at 1316px, its column's right line at 1320px; its items are 20/76/28px tall, not one height (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#servicos > div.container.services-layout > div.service-list > article.service-item:nth-of-type(1) \"01 Landing pagesPáginas estratégicas par\""
+   ]
+  },
+  {
+   "check": "row-lines",
+   "where": "section#servicos > div.container.services-layout > div.service-list > article.service-item:nth-of-type(2) \"02 Sites institucionaisUm espaço profiss\"",
+   "msg": "a row of 3 items: its last item ends at 1316px, its column's right line at 1320px; its items are 20/76/28px tall, not one height (2px either way) (and 2 more like it: \"03 Lojas virtuaisCatálog\", \"04 Projetos personalizad\") (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#servicos > div.container.services-layout > div.service-list > article.service-item:nth-of-type(2) \"02 Sites institucionaisUm espaço profiss\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#projetos > div.container > div.section-heading.portfolio-heading \"Uma amostra do que é possívelProjetos qu\"",
+   "msg": "the two columns of the split start 110px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#projetos > div.container > div.section-heading.portfolio-heading \"Uma amostra do que é possívelProjetos qu\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#processo > div.container > div.section-heading.process-heading \"Um caminho claro, do início ao fimDo pri\"",
+   "msg": "the two columns of the split start 110px apart at the top: a split's columns are top-aligned, 8px either way (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#processo > div.container > div.section-heading.process-heading \"Um caminho claro, do início ao fimDo pri\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#inicio > div.container.hero-grid \"Desenvolvimento web Sua presençadigital,\"",
+   "msg": "the two columns of the split start 82px apart at the top (centred on each other): a split's columns are top-aligned, 8px either way (and 1 more like it: \"Seu próximo passo começa\") (SR-8)",
+   "fix": "top-align both columns of the split (align-items: start)",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#inicio > div.container.hero-grid \"Desenvolvimento web Sua presençadigital,\""
+   ]
+  },
+  {
+   "check": "split-pair",
+   "where": "section#contato > div.container.contact-inner \"Seu próximo passo começa aqui Vamos cria\"",
+   "msg": "the split's columns are off the page's one pair of lines: its right column starts at x 882, the first split's at 769; its right column starts at x 882, on none of the split lines 630 (k=5), 732 (k=6), 834 (k=7) (and 2 more like it: \"Feito para o seu momento\", \"Desenvolvimento web Sua \") (SR-8)",
+   "fix": "start every split's right column on one shared line (wrap.left + k x (width + 24) / 12, k 5, 6 or 7; 6 on a place page) and end the left one 24px before it",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "split-pair"
+   ],
+   "wheres": [
+    "section#contato > div.container.contact-inner \"Seu próximo passo começa aqui Vamos cria\""
+   ]
+  },
+  {
+   "check": "off-grid",
+   "where": "div.container > ol.process-steps > li.process-step:nth-of-type(1) > h3 \"Conversamos\"",
+   "msg": "left edge at 44px, 24px off the page margin at 20px (64 elements, like p.section-intro); 11 more in this section off the grid too (p at 44px, li.process-step:nth-of-type(1) at 44px, li.process-step:nth-of-type(2) at 44px, h3 at 44px, ...)",
+   "fix": "move it onto the page margin, or the column edge its section uses",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "off-grid"
+   ],
+   "wheres": [
+    "div.container > ol.process-steps > li.process-step:nth-of-type(1) > h3 \"Conversamos\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#inicio div.hero-visual \"cypher / web online 01const expe\"",
+   "msg": "starts at x 769; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#inicio div.hero-visual \"cypher / web online 01const expe\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#projetos p.section-intro \"Explore algumas possibilidades d\"",
+   "msg": "starts at x 960; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#projetos p.section-intro \"Explore algumas possibilidades d\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#servicos div.service-list \"01 Landing pagesPáginas estratég\"",
+   "msg": "starts at x 693.8; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#servicos div.service-list \"01 Landing pagesPáginas estratég\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#servicos h3 \"Landing pages\"",
+   "msg": "starts at x 746.8; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#servicos h3 \"Landing pages\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#servicos p \"Páginas estratégicas para divulg\"",
+   "msg": "starts at x 746.8; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#servicos p \"Páginas estratégicas para divulg\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#servicos h3 \"Sites institucionais\"",
+   "msg": "starts at x 746.8; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#servicos h3 \"Sites institucionais\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#servicos p \"Um espaço profissional para apre\"",
+   "msg": "starts at x 746.8; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#servicos p \"Um espaço profissional para apre\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#servicos h3 \"Lojas virtuais\"",
+   "msg": "starts at x 746.8; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#servicos h3 \"Lojas virtuais\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#servicos p \"Catálogo, páginas de produto e u\"",
+   "msg": "starts at x 746.8; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#servicos p \"Catálogo, páginas de produto e u\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#servicos h3 \"Projetos personalizados\"",
+   "msg": "starts at x 746.8; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#servicos h3 \"Projetos personalizados\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#servicos p \"Soluções web definidas de acordo\"",
+   "msg": "starts at x 746.8; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#servicos p \"Soluções web definidas de acordo\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#diferenciais p.difference-lead \"Da primeira ideia ao último ajus\"",
+   "msg": "starts at x 857.4; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#diferenciais p.difference-lead \"Da primeira ideia ao último ajus\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#diferenciais h3 \"Design personalizado\"",
+   "msg": "starts at x 172; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#diferenciais h3 \"Design personalizado\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#diferenciais p \"Uma direção visual construída a \"",
+   "msg": "starts at x 172; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#diferenciais p \"Uma direção visual construída a \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#diferenciais h3 \"Experiência em qualquer disposit\"",
+   "msg": "starts at x 807; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#diferenciais h3 \"Experiência em qualquer disposit\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#diferenciais p \"Navegação pensada para funcionar\"",
+   "msg": "starts at x 807; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#diferenciais p \"Navegação pensada para funcionar\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#diferenciais h3 \"Tecnologia e desempenho\"",
+   "msg": "starts at x 172; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#diferenciais h3 \"Tecnologia e desempenho\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#diferenciais p \"Cuidado com funcionalidade, velo\"",
+   "msg": "starts at x 172; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#diferenciais p \"Cuidado com funcionalidade, velo\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#diferenciais h3 \"Investimento competitivo\"",
+   "msg": "starts at x 807; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#diferenciais h3 \"Investimento competitivo\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#diferenciais p \"Qualidade profissional com propo\"",
+   "msg": "starts at x 807; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#diferenciais p \"Qualidade profissional com propo\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#processo p.section-intro \"Você acompanha o projeto em cada\"",
+   "msg": "starts at x 960; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#processo p.section-intro \"Você acompanha o projeto em cada\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#contato div.contact-aside \"CY / 01Ribeirão Preto, SP\"",
+   "msg": "starts at x 881.8; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#contato div.contact-aside \"CY / 01Ribeirão Preto, SP\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "footer.site-footer div.footer-column \"NavegaçãoProjetosServiçosDiferen\"",
+   "msg": "starts at x 546.5; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "footer.site-footer div.footer-column \"NavegaçãoProjetosServiçosDiferen\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "footer.site-footer div.footer-column \"O que fazemosLanding pagesSites \"",
+   "msg": "starts at x 800.7; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "footer.site-footer div.footer-column \"O que fazemosLanding pagesSites \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "footer.site-footer div.footer-column.footer-location \"Onde estamosRibeirão PretoSão Pa\"",
+   "msg": "starts at x 1107.8; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "footer.site-footer div.footer-column.footer-location \"Onde estamosRibeirão PretoSão Pa\""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "footer.site-footer span \"Feito com intenção, em Ribeirão \"",
+   "msg": "starts at x 649.5; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "footer.site-footer span \"Feito com intenção, em Ribeirão \""
+   ]
+  },
+  {
+   "check": "edge-left",
+   "where": "footer.site-footer a \"Voltar ao início ↑\"",
+   "msg": "starts at x 1245; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "footer.site-footer a \"Voltar ao início ↑\""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\"",
+   "msg": "761px tall; one screen under the nav is 900px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short"
+   ],
+   "wheres": [
+    "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\""
+   ]
+  },
+  {
+   "check": "neighbour-ground",
+   "where": "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\"",
+   "msg": "framed, 61px of #projetos section.portfolio.section-shell \"Uma amostra do que é possívelPro\"'s ground shows",
+   "fix": "end the ground with the section",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour-ground"
+   ],
+   "wheres": [
+    "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#projetos section.portfolio.section-shell \"Uma amostra do que é possívelPro\"",
+   "msg": "1773px, 1.97 screens; a section is exactly one or two (--h)",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#projetos section.portfolio.section-shell \"Uma amostra do que é possívelPro\""
+   ]
+  },
+  {
+   "check": "screen-short",
+   "where": "#servicos section.services.section-shell \"Feito para o seu momento Um site\"",
+   "msg": "719px tall; one screen under the nav is 900px",
+   "fix": "make the section one full screen (--h: 1, layout-v4.md section 2)",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-short",
+    "screen-height"
+   ],
+   "wheres": [
+    "#servicos section.services.section-shell \"Feito para o seu momento Um site\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#servicos section.services.section-shell \"Feito para o seu momento Um site\"",
+   "msg": "framed, 26px of #diferenciais section.differentiators.section-shell \"O cuidado está no conjunto Quali\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#servicos section.services.section-shell \"Feito para o seu momento Um site\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#processo section.process.section-shell \"Um caminho claro, do início ao f\"",
+   "msg": "framed, 101px of #contato section.contact.section-shell \"Seu próximo passo começa aqui Va\" shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#processo section.process.section-shell \"Um caminho claro, do início ao f\""
+   ]
+  },
+  {
+   "check": "neighbour",
+   "where": "#contato section.contact.section-shell \"Seu próximo passo começa aqui Va\"",
+   "msg": "framed, 298px of the footer shows",
+   "fix": "keep the next section's heading and picture out of this screen",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "neighbour"
+   ],
+   "wheres": [
+    "#contato section.contact.section-shell \"Seu próximo passo começa aqui Va\""
+   ]
+  },
+  {
+   "check": "hero-fold",
+   "where": "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\"",
+   "msg": "starts at y 78, not under the nav",
+   "fix": "the hero fills the first screen alone, its button inside it",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "hero-fold"
+   ],
+   "wheres": [
+    "#inicio section.hero.section-shell \"Desenvolvimento web Sua presença\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 27,
+ "at": "2026-11-30T20:33:54.902Z",
+ "doneReason": "Implemented the Cypher institutional site and completed the requested verification."
+}

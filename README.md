@@ -7,10 +7,10 @@ Site institucional estático, sem dependências de build.
 Na raiz do projeto, inicie um servidor HTTP:
 
 ```powershell
-python -m http.server 4173
+python -m http.server 4173 --bind 127.0.0.1
 ```
 
-Abra `http://localhost:4173` no navegador.
+Abra `http://127.0.0.1:4173/` no navegador. Para conferir as transições no ambiente local com a preferência de movimento reduzido ativa, abra `http://127.0.0.1:4173/?movimento=previa`.
 
 ## Configuração
 

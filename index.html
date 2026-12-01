@@ -16,14 +16,44 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;450;500;550;600;650;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./src/styles.css?v=process-type-46" />
+    <link rel="stylesheet" href="./src/styles.css?v=4" />
     <link rel="stylesheet" href="./src/demo-site.css" />
-    <script type="module" src="./src/main.js"></script>
+    <link rel="modulepreload" href="./src/motion.js?v=3" media="(prefers-reduced-motion: no-preference)" />
+    <script>
+      {
+        const root = document.documentElement;
+        const preview = ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname)
+          && new URLSearchParams(location.search).get("movimento") === "previa";
+        root.classList.toggle("motion-preview", preview);
+
+        if ((preview || matchMedia("(prefers-reduced-motion: no-preference)").matches)
+            && (!location.hash || location.hash === "#inicio")) {
+          root.classList.add("intro-enabled");
+          document.addEventListener("animationstart", function markIntroStart(event) {
+            if (event.animationName !== "cypher-intro" || !root.classList.contains("intro-enabled")) return;
+            root.classList.add("intro-fallback-started");
+            document.removeEventListener("animationstart", markIntroStart);
+          });
+          function endIntro(event) {
+            if (event.animationName !== "cypher-intro") return;
+            if (event.type === "animationend" && !event.target.matches(".hero-project-prompts")) return;
+            root.classList.remove("intro-enabled", "intro-fallback-started");
+            document.removeEventListener("animationend", endIntro);
+            document.removeEventListener("animationcancel", endIntro);
+          }
+          document.addEventListener("animationend", endIntro);
+          document.addEventListener("animationcancel", endIntro);
+        }
+      }
+    </script>
+    <script defer src="./src/vendor/gsap.min.js"></script>
+    <script defer src="./src/vendor/ScrollTrigger.min.js"></script>
+    <script type="module" src="./src/main.js?v=4"></script>
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
     <header class="site-header" data-header>
-      <div class="container header-inner">
+      <div class="container header-inner" data-enter>
         <a class="brand-slot" href="#inicio" aria-label="Cypher Sistemas, início"><img class="brand-logo" src="./imagens/logo-cypher-site.png" alt="" /></a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Abrir menu" data-menu-toggle>
           <span></span><span></span>
@@ -43,16 +73,16 @@
       <section class="hero section-shell" id="inicio" aria-labelledby="hero-title">
         <div class="container hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow hero-eyebrow" data-enter style="--enter-delay: 0ms"><span class="status-dot"></span> desenvolvimento de sistemas web.</p>
-            <h1 id="hero-title" data-enter style="--enter-delay: 90ms">Sua presença<br /><span>digital, <span class="hero-last-line">elevada.</span></span></h1>
-            <p class="hero-description" data-enter style="--enter-delay: 180ms">Desenvolvemos sites personalizados para o seu negócio, com design profissional, tecnologia e preços acessíveis.</p>
-            <div class="hero-action" data-enter style="--enter-delay: 270ms">
+            <p class="eyebrow hero-eyebrow" data-enter style="--intro-order: 1"><span class="status-dot"></span> desenvolvimento de sistemas web.</p>
+            <h1 id="hero-title" data-enter style="--intro-order: 2">Sua presença<br /><span>digital, <span class="hero-last-line">elevada.</span></span></h1>
+            <p class="hero-description" data-enter style="--intro-order: 3">Desenvolvemos sites personalizados para o seu negócio, com design profissional, tecnologia e preços acessíveis.</p>
+            <div class="hero-action" data-enter style="--intro-order: 4">
               <p>Vamos criar seu site?</p>
               <a class="button button-primary whatsapp-link" data-whatsapp href="#contato">Solicite seu orçamento<svg class="whatsapp-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32 100.5 32 .4 132.2.4 255.6c0 39.3 10.3 77.7 29.9 111.4L0 480l116.1-30.5c32 17.5 68 26.7 104.9 26.7h.1c123.3 0 224.5-100.2 224.5-223.6 0-59.3-23-115-64.7-156.5zM221.1 439.6c-32.7 0-64.8-8.8-92.8-25.4l-6.7-4-68.9 18.1 18.4-67.1-4.4-7c-18.3-29.1-28-62.7-28-97.1 0-101 82.2-183.2 183.3-183.2 49 0 95 19.1 129.6 53.7s53.7 80.7 53.7 129.7c-.1 101-82.4 183.2-183.2 183.2zm101.1-137.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.7-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.4 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.7 83.7 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.3-5-3.7-10.6-6.5z"/></svg></a>
             </div>
           </div>
-          <div class="hero-project-prompts"><p class="hero-project-description">explore sites que já desenvolvemos para diferentes negócios.</p><a class="text-link hero-project-link" href="#projetos" data-enter style="--enter-delay: 360ms">Conheça nossos projetos <span aria-hidden="true">↓</span></a></div>
-          <div class="hero-visual" aria-label="Composição gráfica inspirada em interfaces web" role="img" data-enter style="--enter-delay: 180ms">
+          <div class="hero-project-prompts" data-enter style="--intro-order: 6"><p class="hero-project-description">explore sites que já desenvolvemos para diferentes negócios.</p><a class="text-link hero-project-link" href="#projetos">Conheça nossos projetos <span aria-hidden="true">↓</span></a></div>
+          <div class="hero-visual" aria-label="Composição gráfica inspirada em interfaces web" role="img" data-enter style="--intro-order: 5">
             <div class="hero-orbit-field" aria-hidden="true">
               <span class="visual-orbit orbit-one"></span>
               <span class="visual-orbit orbit-two"></span>
@@ -113,21 +143,23 @@
         </div>
       </section>
 
-      <section class="process section-shell" id="processo" aria-labelledby="process-title">
-        <div class="container">
-          <div class="section-heading process-heading">
-            <div><p class="eyebrow">Um caminho claro, do início ao fim.</p><h2 id="process-title">Do primeiro <span>contato</span><br />à <span>publicação</span>.</h2></div>
-            <p class="section-intro">Você acompanha o projeto em cada etapa, com espaço para alinhar ideias e fazer ajustes.</p>
+      <div id="processo">
+        <section class="process section-shell" aria-labelledby="process-title">
+          <div class="container">
+            <div class="section-heading process-heading">
+              <div><p class="eyebrow">Um caminho claro, do início ao fim.</p><h2 id="process-title">Do primeiro <span>contato</span><br />à <span>publicação</span>.</h2></div>
+              <p class="section-intro">Você acompanha o projeto em cada etapa, com espaço para alinhar ideias e fazer ajustes.</p>
+            </div>
+            <ol class="process-steps" data-process-steps></ol>
           </div>
-          <ol class="process-steps" data-process-steps></ol>
-        </div>
-      </section>
+        </section>
+      </div>
 
       <section class="contact section-shell" id="contato" aria-labelledby="contact-title">
         <div class="container contact-inner">
           <div class="contact-grid-mark" aria-hidden="true"></div>
           <div class="contact-copy">
-            <p class="eyebrow">Seu próximo passo começa aqui</p>
+            <p class="eyebrow">Seu próximo passo começa aqui.</p>
             <h2 id="contact-title">Vamos criar<br />seu site<span class="period">?</span></h2>
             <p>Seu negócio merece uma presença digital à altura. Vamos tirar seu projeto do papel?</p>
             <a class="button button-light whatsapp-link" data-whatsapp href="#contato">Solicite seu orçamento<svg class="whatsapp-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32 100.5 32 .4 132.2.4 255.6c0 39.3 10.3 77.7 29.9 111.4L0 480l116.1-30.5c32 17.5 68 26.7 104.9 26.7h.1c123.3 0 224.5-100.2 224.5-223.6 0-59.3-23-115-64.7-156.5zM221.1 439.6c-32.7 0-64.8-8.8-92.8-25.4l-6.7-4-68.9 18.1 18.4-67.1-4.4-7c-18.3-29.1-28-62.7-28-97.1 0-101 82.2-183.2 183.3-183.2 49 0 95 19.1 129.6 53.7s53.7 80.7 53.7 129.7c-.1 101-82.4 183.2-183.2 183.2zm101.1-137.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.7-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.4 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.7 83.7 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.3-5-3.7-10.6-6.5z"/></svg></a>
@@ -140,11 +172,32 @@
     <footer class="site-footer">
       <div class="container footer-main">
         <div class="footer-brand"><a class="brand-slot" href="#inicio" aria-label="Cypher Sistemas, início"><img class="brand-logo" src="./imagens/logo-cypher-site.png" alt="" /></a><p>Cypher Sistemas desenvolve sites para ideias que merecem espaço.</p></div>
-        <div class="footer-column"><h2>Navegação</h2><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#processo">Processo</a></div>
-        <div class="footer-column"><h2>O que fazemos</h2><a href="#servicos">Landing pages</a><a href="#servicos">Sites institucionais</a><a href="#servicos">Lojas virtuais</a><a href="#servicos">Projetos personalizados</a></div>
-        <div class="footer-column footer-location"><h2>Onde estamos</h2><p>Ribeirão Preto<br />São Paulo, Brasil</p><a class="footer-contact whatsapp-link" data-whatsapp href="#contato">Solicite seu orçamento<svg class="whatsapp-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32 100.5 32 .4 132.2 .4 255.6c0 39.3 10.3 77.7 29.9 111.4L0 480l116.1-30.5c32 17.5 68 26.7 104.9 26.7h.1c123.3 0 224.5-100.2 224.5-223.6 0-59.3-23-115-64.7-156.5zM221.1 439.6c-32.7 0-64.8-8.8-92.8-25.4l-6.7-4-68.9 18.1 18.4-67.1-4.4-7c-18.3-29.1-28-62.7-28-97.1 0-101 82.2-183.2 183.3-183.2 49 0 95 19.1 129.6 53.7s53.7 80.7 53.7 129.7c-.1 101-82.4 183.2-183.2 183.2zm101.1-137.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.7-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.4 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.7 83.7 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.3-5-3.7-10.6-6.5z"/></svg></a></div>
+        <div class="footer-column footer-navigation"><h2>Navegação</h2><a href="#projetos">Projetos</a><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#processo">Processo</a></div>
+        <div class="footer-map">
+          <div class="footer-map-view">
+            <iframe
+              src="https://www.google.com/maps/embed?origin=mfe&amp;pb=!1m10!1m8!1m3!1d238102.79684927579!2d-47.81!3d-21.178!3m2!1i1024!2i768!4f13.1!6i11!3m1!1spt-BR!5m1!1spt-BR"
+              title="Mapa de Ribeirão Preto, São Paulo, Brasil"
+              width="300"
+              height="200"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+              allow="geolocation 'none'"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <a class="nav-cta whatsapp-link" data-whatsapp href="#contato">Solicite seu orçamento<svg class="whatsapp-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><path d="M380.9 97.1C339 55.1 283.2 32 223.9 32 100.5 32 .4 132.2 .4 255.6c0 39.3 10.3 77.7 29.9 111.4L0 480l116.1-30.5c32 17.5 68 26.7 104.9 26.7h.1c123.3 0 224.5-100.2 224.5-223.6 0-59.3-23-115-64.7-156.5zM221.1 439.6c-32.7 0-64.8-8.8-92.8-25.4l-6.7-4-68.9 18.1 18.4-67.1-4.4-7c-18.3-29.1-28-62.7-28-97.1 0-101 82.2-183.2 183.3-183.2 49 0 95 19.1 129.6 53.7s53.7 80.7 53.7 129.7c-.1 101-82.4 183.2-183.2 183.2zm101.1-137.5c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.7-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.4 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2s-9.7 1.4-14.8 6.9c-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.7 83.7 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.3-5-3.7-10.6-6.5z"/></svg></a>
+        </div>
+        <div class="footer-column footer-services"><h2>O que fazemos</h2><a href="#servicos">Landing pages</a><a href="#servicos">Sites institucionais</a><a href="#servicos">Lojas virtuais</a><a href="#servicos">Projetos personalizados</a></div>
       </div>
-      <div class="container footer-bottom"><span>© <span data-year></span> Cypher Sistemas</span><span>Feito com intenção, em Ribeirão Preto.</span><a href="#inicio">Voltar ao início ↑</a></div>
+      <div class="container footer-bottom">
+        <div class="footer-legal">
+          <span>© <span data-year>2026</span> Cypher Sistemas. Todos os direitos reservados.</span>
+          <a class="footer-privacy-link" href="./politica-de-privacidade.html">Política de Privacidade</a>
+        </div>
+        <span>Feito com intenção, em Ribeirão Preto.</span>
+        <a href="#inicio">Voltar ao início ↑</a>
+      </div>
     </footer>
     <div class="notice" role="status" aria-live="polite" data-notice hidden></div>
   </body>

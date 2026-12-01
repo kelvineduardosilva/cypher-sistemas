@@ -62,10 +62,13 @@ differenceList.innerHTML = differentiators
 processList.innerHTML = processSteps
   .map(
     (step) => `
-      <li class="process-step" data-reveal>
-        <span class="step-number">${step.number}</span>
-        <h3>${step.title}</h3>
-        <p>${step.description}</p>
+      <li class="process-step">
+        <span class="process-fill" aria-hidden="true"></span>
+        <div data-reveal>
+          <span class="step-number">${step.number}</span>
+          <h3>${step.title}</h3>
+          <p>${step.description}</p>
+        </div>
       </li>`,
   )
   .join("");
@@ -116,7 +119,7 @@ if (siteConfig.instagramUrl) {
   instagram.target = "_blank";
   instagram.rel = "noopener noreferrer";
   instagram.textContent = "Instagram ↗";
-  document.querySelector(".footer-location").append(instagram);
+  document.querySelector(".footer-map").append(instagram);
 }
 
 const header = document.querySelector("[data-header]");
@@ -165,23 +168,9 @@ const loadDesktopDemo = () => {
 servicesDemoBreakpoint.addEventListener("change", loadDesktopDemo);
 loadDesktopDemo();
 
-if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-  const revealItems = document.querySelectorAll("[data-reveal]");
-  const observer = new IntersectionObserver(
-    (entries, currentObserver) => {
-      entries.forEach((entry) => {
-        if (!entry.isIntersecting) return;
-        entry.target.classList.add("is-visible");
-        currentObserver.unobserve(entry.target);
-      });
-    },
-    { rootMargin: "0px 0px -35px 0px", threshold: 0.08 },
-  );
-
-  revealItems.forEach((item, index) => {
-    item.style.setProperty("--reveal-delay", `${Math.min(index % 4, 3) * 55}ms`);
-    observer.observe(item);
+import("./motion.js?v=3")
+  .then(({ initMotion }) => initMotion())
+  .catch((error) => {
+    console.error("Não foi possível carregar as animações da página.", error);
   });
-  document.documentElement.classList.add("reveal-ready");
-}
 

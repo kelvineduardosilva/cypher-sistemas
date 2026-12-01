@@ -64,32 +64,40 @@ export const projects = [
 
 export const services = [
   {
-    number: "01",
+    number: "1",
     title: "Landing pages",
     description:
-      "Páginas estratégicas para divulgar serviços, campanhas e ofertas com clareza e foco em conversão.",
-    symbol: "↗",
+      "Páginas para divulgar produtos, serviços ou ofertas, atrair clientes e incentivar ações como compras e contatos.",
   },
   {
-    number: "02",
+    number: "2",
     title: "Sites institucionais",
     description:
-      "Um espaço profissional para apresentar sua empresa, seus serviços e aquilo que a diferencia.",
-    symbol: "▤",
+      "Sites profissionais para apresentar sua empresa, seus serviços, transmitir confiança e fortalecer sua presença online.",
   },
   {
-    number: "03",
+    number: "3",
     title: "Lojas virtuais",
     description:
-      "Catálogo, páginas de produto e uma experiência organizada para comercializar online.",
-    symbol: "◫",
+      "Plataformas para vender produtos pela internet, com catálogo, páginas de produtos e uma experiência de compra organizada.",
   },
   {
-    number: "04",
+    number: "4",
     title: "Projetos personalizados",
     description:
-      "Soluções web definidas de acordo com as necessidades e os objetivos de cada negócio.",
-    symbol: "⌘",
+      "Soluções web desenvolvidas sob medida para atender às necessidades e aos objetivos específicos de cada negócio.",
+  },
+  {
+    number: "5",
+    title: "Cardápios digitais",
+    description:
+      "Cardápios online para restaurantes, lanchonetes e outros estabelecimentos, facilitando a visualização de produtos e pedidos.",
+  },
+  {
+    number: "6",
+    title: "Sistemas de agendamento",
+    description:
+      "Sistemas para organizar e facilitar agendamentos de consultas, serviços e atendimentos, de forma prática e online.",
   },
 ];
 
@@ -99,28 +107,28 @@ export const differentiators = [
     title: "Design personalizado",
     description:
       "Uma direção visual construída a partir da identidade, do posicionamento e das necessidades do seu negócio.",
-    marker: "D",
+    marker: "1",
   },
   {
     number: "02",
     title: "Experiência em qualquer dispositivo",
     description:
       "Navegação pensada para funcionar bem em computadores, tablets e smartphones.",
-    marker: "↔",
+    marker: "2",
   },
   {
     number: "03",
     title: "Tecnologia e desempenho",
     description:
       "Cuidado com funcionalidade, velocidade, organização e experiência de navegação.",
-    marker: "⌘",
+    marker: "3",
   },
   {
     number: "04",
     title: "Investimento competitivo",
     description:
       "Qualidade profissional com propostas alinhadas às necessidades e à realidade de cada projeto.",
-    marker: "↗",
+    marker: "4",
   },
 ];
 

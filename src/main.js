@@ -45,7 +45,6 @@ serviceList.innerHTML = services
       <article class="service-item" data-reveal>
         <span class="service-number">${service.number}</span>
         <div><h3>${service.title}</h3><p>${service.description}</p></div>
-        <span class="service-symbol" aria-hidden="true">${service.symbol}</span>
       </article>`,
   )
   .join("");
@@ -148,6 +147,23 @@ document.addEventListener("keydown", (event) => {
   }
 });
 window.matchMedia("(min-width: 681px)").addEventListener("change", () => setMenuOpen(false));
+
+const servicesDemoRoot = document.querySelector("[data-services-demo]");
+const servicesDemoBreakpoint = window.matchMedia("(min-width: 901px)");
+const loadDesktopDemo = () => {
+  if (!servicesDemoRoot || !servicesDemoBreakpoint.matches || servicesDemoRoot.dataset.loaded) return;
+
+  servicesDemoRoot.dataset.loaded = "true";
+  import("./demo-site.js")
+    .then(({ initDemoSite }) => initDemoSite(servicesDemoRoot))
+    .catch((error) => {
+      delete servicesDemoRoot.dataset.loaded;
+      console.error("Não foi possível carregar a demonstração de serviços.", error);
+    });
+};
+
+servicesDemoBreakpoint.addEventListener("change", loadDesktopDemo);
+loadDesktopDemo();
 
 if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   const revealItems = document.querySelectorAll("[data-reveal]");

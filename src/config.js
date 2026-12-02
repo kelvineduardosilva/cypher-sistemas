@@ -5,6 +5,50 @@ export const siteConfig = {
   instagramUrl: "",
 };
 
+const blacklineAssets = "./portifolio-blackline";
+
+export const projectPresentations = [
+  {
+    name: "Blackline — Estética Automotiva",
+    category: "Landing page",
+    url: "https://landing-page-blackline.onrender.com",
+    linkLabel: "Acessar site",
+    showcases: [
+      ["01", "Hero"],
+      ["02", "Serviços"],
+      ["03", "Resultados"],
+      ["04", "Estúdio"],
+      ["05", "Galeria"],
+      ["06", "Perguntas frequentes"],
+      ["07", "Contato"],
+      ["08", "Rodapé"],
+    ].map(([number, label]) => ({
+      label,
+      src: `${blacklineAssets}/showcases/blackline-showcase-${number}.webp`,
+      width: 1600,
+      height: 900,
+    })),
+    videos: [
+      {
+        device: "desktop",
+        label: "Desktop",
+        poster: `${blacklineAssets}/capas/blackline-desktop-hero.webp`,
+        src: `${blacklineAssets}/videos/blackline-desktop.mp4`,
+        width: 1920,
+        height: 1080,
+      },
+      {
+        device: "mobile",
+        label: "Mobile",
+        poster: `${blacklineAssets}/capas/blackline-mobile-hero.webp`,
+        src: `${blacklineAssets}/videos/blackline-mobile.mp4`,
+        width: 780,
+        height: 1688,
+      },
+    ],
+  },
+];
+
 export const projects = [
   {
     number: "01",

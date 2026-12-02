@@ -1,9 +1,12 @@
-import { differentiators, processSteps, projects, services, siteConfig } from "./config.js";
+import { differentiators, processSteps, projectPresentations, projects, services, siteConfig } from "./config.js?v=2";
+import { renderProjectPresentations } from "./project-presentation.js";
 
 const projectGrid = document.querySelector("[data-project-grid]");
 const serviceList = document.querySelector("[data-service-list]");
 const differenceList = document.querySelector("[data-difference-list]");
 const processList = document.querySelector("[data-process-steps]");
+
+renderProjectPresentations(document.querySelector("[data-project-presentations]"), projectPresentations);
 
 const projectPreview = (project) => `
   <div class="project-preview preview-${project.visual}" aria-hidden="true">

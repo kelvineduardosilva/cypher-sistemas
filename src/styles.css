@@ -188,9 +188,13 @@ p { text-wrap: pretty; }
 .project-description { max-width: 440px; margin: 7px 0 0; color: var(--muted); font-size: 14px; line-height: 1.65; }
 
 .project-presentations { display: grid; gap: 38px; margin-bottom: 38px; }
-.project-presentation-heading { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 6px 18px; margin-bottom: 14px; }
-.project-presentation-title .project-name { font-size: clamp(20px, 2.4vw, 28px); }
-.project-presentation-link { min-height: 44px; color: var(--blue-light); }
+.project-presentation-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-bottom: 14px; }
+.project-presentation-heading .project-category { flex: 0 0 100%; margin: 0; font-size: 17px; line-height: 1.4; }
+.project-category-description { color: var(--muted); }
+.project-presentation-heading .project-name { font-size: clamp(20px, 2.4vw, 28px); }
+.project-presentation-actions { display: flex; flex: 1 1 0; min-width: 0; align-items: center; gap: 8px 18px; }
+.project-presentation-budget { min-width: 0; min-height: 44px; gap: 9px; line-height: 1.2; text-align: center; }
+.project-presentation-link { min-height: 44px; margin-inline-start: auto; color: var(--blue-light); font-size: 18px; white-space: nowrap; }
 .project-presentation-link:hover { color: var(--white); }
 .project-presentation-heading + .project-description { margin-bottom: 14px; }
 .project-presentation { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 14px; }
@@ -201,6 +205,7 @@ p { text-wrap: pretty; }
 .project-showcase-frame img, .project-video-frame img, .project-video-frame video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
 .project-showcase-frame img:not([src]), .project-video-frame img:not([src]) { visibility: hidden; }
 .project-showcase-controls { display: flex; min-height: 44px; align-items: center; justify-content: space-between; gap: 4px; padding-inline: 8px; border-top: 1px solid var(--line); }
+.project-showcase-navigation { display: flex; min-width: 0; align-items: center; }
 .project-showcase-steps { display: flex; flex-wrap: wrap; }
 .project-showcase-step, .project-media-icon { display: grid; flex: none; place-items: center; min-height: 44px; padding: 0; border: 0; border-radius: 4px; background: transparent; color: var(--muted); cursor: pointer; }
 .project-showcase-step { width: clamp(24px, 4vw, 30px); }
@@ -299,8 +304,7 @@ p { text-wrap: pretty; }
 
 @media (max-width: 520px) {
   .project-presentations { gap: 30px; margin-bottom: 30px; }
-  .project-presentation-heading { align-items: center; }
-  .project-presentation-link { font-size: 14px; }
+  .project-presentation-link { font-size: 17px; }
   .project-videos { grid-template-columns: minmax(0, 1fr); justify-items: center; gap: 14px; padding: 14px; }
   .project-video--desktop { width: 100%; }
   .project-video--mobile { width: min(70%, 224px); }
@@ -308,6 +312,10 @@ p { text-wrap: pretty; }
 }
 
 @media (max-width: 680px) {
+  .project-presentation-heading .project-name { flex-basis: 100%; }
+  .project-presentation-actions { column-gap: 8px; }
+  .project-presentation-budget { padding-inline: 10px; }
+
   .project-presentation:has(> [data-showcase-layout="monitor-phone"]) {
     margin-inline: -14px;
   }
@@ -707,6 +715,7 @@ p { text-wrap: pretty; }
 @media (max-width: 370px) {
   .container { width: calc(100% - 32px); }
   .mobile-header-cta { max-width: 46%; text-align: center; white-space: normal; }
+  .project-showcase-step { width: 20px; }
   .hero h1 { font-size: 42px; }
   .button { gap: 14px; padding-inline: 13px; font-size: 14px; }
   .project-category { font-size: 11px; }

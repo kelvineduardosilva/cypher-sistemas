@@ -4,6 +4,8 @@ const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
 const playIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M9 5v14l11-7z"/></svg>';
 const pauseIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5h3v14H8zm5 0h3v14h-3z"/></svg>';
+const previousIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>';
+const nextIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
 const restartIcon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 1 2.6 6.4M3 5v7h7"/></svg>';
 
 function showcaseAlt(project, slide) {
@@ -23,10 +25,18 @@ function showcaseMarkup(project) {
         </div>
       </div>
       <div class="project-showcase-controls">
-        <div class="project-showcase-steps" role="group" aria-label="Seções da apresentação">
-          ${project.showcases.map((slide, index) => `
-            <button class="project-showcase-step" type="button" aria-label="${slide.label}"
-              ${index === 0 ? 'aria-current="true"' : ""}><span></span></button>`).join("")}
+        <div class="project-showcase-navigation">
+          ${project.showcases.length > 1 ? `
+            <button class="project-media-icon" data-showcase-direction="-1" type="button"
+              aria-label="Imagem anterior">${previousIcon}</button>` : ""}
+          <div class="project-showcase-steps" role="group" aria-label="Seções da apresentação">
+            ${project.showcases.map((slide, index) => `
+              <button class="project-showcase-step" type="button" aria-label="${slide.label}"
+                ${index === 0 ? 'aria-current="true"' : ""}><span></span></button>`).join("")}
+          </div>
+          ${project.showcases.length > 1 ? `
+            <button class="project-media-icon" data-showcase-direction="1" type="button"
+              aria-label="Próxima imagem">${nextIcon}</button>` : ""}
         </div>
         <button class="project-media-icon project-showcase-toggle" type="button"
           aria-label="Pausar carrossel">${pauseIcon}</button>
@@ -57,6 +67,7 @@ function videoMarkup(video, projectName) {
 
 function initShowcase(showcase, project, visibilityObserver, callbacks) {
   const frame = showcase.querySelector(".project-showcase-frame");
+  const navigation = showcase.querySelector(".project-showcase-navigation");
   const steps = [...showcase.querySelectorAll(".project-showcase-step")];
   const toggle = showcase.querySelector(".project-showcase-toggle");
   const slides = project.showcases;
@@ -67,11 +78,13 @@ function initShowcase(showcase, project, visibilityObserver, callbacks) {
   let timer;
   let revision = 0;
   let selection = 0;
+  let pendingIndex;
   let visible = false;
   let paused = false;
   let focused = false;
 
-  const canRotate = () => visible && !paused && !focused && !reducedMotion.matches && !document.hidden && slides.length > 1;
+  const canRotate = () => visible && pendingIndex === undefined && !paused && !focused
+    && !reducedMotion.matches && !document.hidden && slides.length > 1;
 
   function loadSlide(index) {
     if (nextImage?.index === index) return nextImage.ready;
@@ -151,18 +164,33 @@ function initShowcase(showcase, project, visibilityObserver, callbacks) {
     schedule();
   }
 
+  async function selectSlide(index, { pause = true } = {}) {
+    const requested = ++selection;
+    pendingIndex = index === current ? undefined : index;
+    if (pause) setPaused(true);
+    else schedule();
+    if (pendingIndex === undefined) return;
+
+    const image = await loadSlide(index);
+    if (requested !== selection) return;
+    pendingIndex = undefined;
+    if (image) showSlide(index, image, false);
+    schedule();
+  }
+
   toggle.addEventListener("click", () => {
     selection += 1;
+    pendingIndex = undefined;
     setPaused(!paused);
   });
   steps.forEach((step, index) => {
-    step.addEventListener("click", async () => {
-      const requested = ++selection;
-      setPaused(true);
-      if (index !== current) {
-        const image = await loadSlide(index);
-        if (image && requested === selection) showSlide(index, image, false);
-      }
+    step.addEventListener("click", () => selectSlide(index));
+  });
+  navigation.querySelectorAll("[data-showcase-direction]").forEach((button) => {
+    const direction = Number(button.dataset.showcaseDirection);
+    button.addEventListener("click", () => {
+      const index = (pendingIndex ?? current) + direction;
+      selectSlide((index + slides.length) % slides.length, { pause: false });
     });
   });
 
@@ -256,12 +284,16 @@ export function renderProjectPresentations(root, projects) {
   root.innerHTML = projects.map((project) => `
     <article class="project-presentation-card" data-reveal>
       <div class="project-presentation-heading">
-        <div class="project-presentation-title">
-          <span class="project-category">${project.category}</span>
-          <h3 class="project-name">${project.name}</h3>
-        </div>
-        ${project.url ? `<a class="text-link project-presentation-link" href="${project.url}" target="_blank" rel="noopener noreferrer">
-          ${project.linkLabel} <span aria-hidden="true">↗</span></a>` : ""}
+        <p class="project-category">${project.category}${project.categoryDescription
+          ? ` <span class="project-category-description">— ${project.categoryDescription}</span>` : ""}</p>
+        <h3 class="project-name">${project.name}</h3>
+        ${project.budgetLinkLabel || project.url ? `
+          <div class="project-presentation-actions">
+            ${project.budgetLinkLabel ? `<a class="button button-primary project-presentation-budget" data-whatsapp href="#contato">
+              ${project.budgetLinkLabel}<svg class="whatsapp-icon" viewBox="0 0 448 512" aria-hidden="true" focusable="false"><use href="#whatsapp-nav-icon"/></svg></a>` : ""}
+            ${project.url ? `<a class="text-link project-presentation-link" href="${project.url}" target="_blank" rel="noopener noreferrer">
+              ${project.linkLabel} <span aria-hidden="true">↗</span></a>` : ""}
+          </div>` : ""}
       </div>
       ${project.description ? `<p class="project-description">${project.description}</p>` : ""}
       <div class="project-presentation">

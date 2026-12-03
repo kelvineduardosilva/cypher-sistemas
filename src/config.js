@@ -10,9 +10,11 @@ const blacklineAssets = "./portifolio-blackline";
 export const projectPresentations = [
   {
     name: "Blackline — Estética Automotiva",
-    category: "Landing page",
+    category: "Landing Page",
+    categoryDescription: "uma página personalizada para destacar seu negócio, conquistar a confiança do público e gerar mais contatos, orçamentos e vendas.",
     url: "https://landing-page-blackline.onrender.com",
     linkLabel: "Acessar site",
+    budgetLinkLabel: "Solicite seu orçamento",
     showcaseLayout: "monitor-phone",
     showcases: [
       ["01", "Hero"],

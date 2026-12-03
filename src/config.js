@@ -5,7 +5,9 @@ export const siteConfig = {
   instagramUrl: "",
 };
 
-const blacklineAssets = "./portifolio-blackline";
+const blacklineAssets = "./portfolio-blackline";
+const formaAssets = "./portfolio-forma";
+const allureAssets = "./portfolio-allure";
 
 export const projectPresentations = [
   {
@@ -45,6 +47,90 @@ export const projectPresentations = [
         label: "Mobile",
         poster: `${blacklineAssets}/capas/blackline-mobile-hero.webp`,
         src: `${blacklineAssets}/videos/blackline-mobile.mp4`,
+        width: 780,
+        height: 1688,
+      },
+    ],
+  },
+  {
+    name: "FORMA. — Moda e Vestuário",
+    category: "Loja Virtual",
+    categoryDescription: "uma vitrine de moda com coleções editoriais, filtros de catálogo e uma jornada de compra da escolha do tamanho ao checkout.",
+    url: "https://forma-wear.onrender.com",
+    linkLabel: "Acessar site",
+    budgetLinkLabel: "Solicite seu orçamento",
+    showcaseLayout: "monitor-phone",
+    showcases: [
+      ["01", "Início"],
+      ["02", "Categorias"],
+      ["03", "Novidades"],
+      ["04", "Editorial"],
+      ["05", "Coleções editoriais"],
+      ["06", "Mais vendidos"],
+      ["07", "Coleções e benefícios"],
+      ["08", "Rodapé"],
+    ].map(([number, label]) => ({
+      label,
+      src: `${formaAssets}/showcases/forma-showcase-${number}.webp`,
+      width: 1600,
+      height: 900,
+    })),
+    videos: [
+      {
+        device: "desktop",
+        label: "Desktop",
+        poster: `${formaAssets}/capas/forma-desktop-hero.webp`,
+        src: `${formaAssets}/videos/forma-desktop.mp4`,
+        width: 1920,
+        height: 1080,
+      },
+      {
+        device: "mobile",
+        label: "Mobile",
+        poster: `${formaAssets}/capas/forma-mobile-hero.webp`,
+        src: `${formaAssets}/videos/forma-mobile.mp4`,
+        width: 780,
+        height: 1688,
+      },
+    ],
+  },
+  {
+    name: "Allure Beauty Studio — Beleza e Estética",
+    category: "Site Institucional",
+    categoryDescription: "apresente sua empresa, mostre seus serviços e explique como funciona o atendimento para despertar o interesse do público e gerar mais vendas.",
+    url: "https://allure-beauty.onrender.com/",
+    linkLabel: "Acessar site",
+    budgetLinkLabel: "Solicite seu orçamento",
+    showcaseLayout: "monitor-phone",
+    showcases: [
+      ["01", "Início"],
+      ["02", "Sobre"],
+      ["03", "Serviços"],
+      ["04", "Espaço"],
+      ["05", "Especialistas"],
+      ["06", "Depoimentos"],
+      ["07", "Contato"],
+      ["08", "Rodapé"],
+    ].map(([number, label]) => ({
+      label,
+      src: `${allureAssets}/showcases/allure-showcase-${number}.webp`,
+      width: 1600,
+      height: 900,
+    })),
+    videos: [
+      {
+        device: "desktop",
+        label: "Desktop",
+        poster: `${allureAssets}/capas/allure-desktop-hero.webp`,
+        src: `${allureAssets}/videos/allure-desktop.mp4`,
+        width: 1920,
+        height: 1080,
+      },
+      {
+        device: "mobile",
+        label: "Mobile",
+        poster: `${allureAssets}/capas/allure-mobile-hero.webp`,
+        src: `${allureAssets}/videos/allure-mobile.mp4`,
         width: 780,
         height: 1688,
       },

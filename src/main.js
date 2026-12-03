@@ -1,4 +1,4 @@
-import { differentiators, processSteps, projectPresentations, projects, services, siteConfig } from "./config.js?v=2";
+import { differentiators, processSteps, projectPresentations, projects, services, siteConfig } from "./config.js?v=5";
 import { renderProjectPresentations } from "./project-presentation.js";
 
 const projectGrid = document.querySelector("[data-project-grid]");

@@ -12,11 +12,15 @@ function showcaseAlt(project, slide) {
 
 function showcaseMarkup(project) {
   const first = project.showcases[0];
+  const imageUrl = new URL(first.src, document.baseURI).href;
+  const layout = project.showcaseLayout ? ` data-showcase-layout="${project.showcaseLayout}"` : "";
   return `
-    <div class="project-showcase" role="group" aria-label="Showcases de ${project.name}">
+    <div class="project-showcase"${layout} role="group" aria-label="Showcases de ${project.name}">
       <div class="project-showcase-frame" data-project-media>
-        <img width="${first.width}" height="${first.height}" data-src="${first.src}"
-          alt="${showcaseAlt(project, first)}" decoding="async">
+        <div class="project-showcase-slide" style="--showcase-image: url('${imageUrl}')">
+          <img width="${first.width}" height="${first.height}" data-src="${first.src}"
+            alt="${showcaseAlt(project, first)}" decoding="async">
+        </div>
       </div>
       <div class="project-showcase-controls">
         <div class="project-showcase-steps" role="group" aria-label="Seções da apresentação">
@@ -87,9 +91,13 @@ function initShowcase(showcase, project, visibilityObserver, callbacks) {
 
   function showSlide(index, image, animate) {
     animation?.finish();
-    const previous = currentImage;
-    previous.setAttribute("aria-hidden", "true");
-    frame.append(image);
+    const previous = currentImage.parentElement;
+    currentImage.setAttribute("aria-hidden", "true");
+    const slide = document.createElement("div");
+    slide.className = "project-showcase-slide";
+    slide.style.setProperty("--showcase-image", `url("${image.src}")`);
+    slide.append(image);
+    frame.append(slide);
     currentImage = image;
     steps[current].removeAttribute("aria-current");
     steps[index].setAttribute("aria-current", "true");
@@ -101,7 +109,7 @@ function initShowcase(showcase, project, visibilityObserver, callbacks) {
       return;
     }
 
-    animation = image.animate([
+    animation = slide.animate([
       { opacity: 0, transform: "translateX(12px)" },
       { opacity: 1, transform: "translateX(0)" },
     ], {

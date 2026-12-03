@@ -13,6 +13,7 @@ export const projectPresentations = [
     category: "Landing page",
     url: "https://landing-page-blackline.onrender.com",
     linkLabel: "Acessar site",
+    showcaseLayout: "monitor-phone",
     showcases: [
       ["01", "Hero"],
       ["02", "Serviços"],

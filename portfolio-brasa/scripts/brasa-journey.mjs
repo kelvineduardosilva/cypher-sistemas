@@ -1,0 +1,343 @@
+import assert from 'node:assert/strict'
+
+const profile = {
+  name: 'Cliente de Exemplo',
+  email: 'pedido@brasa.example',
+  telephone: '16000000000',
+  password: 'BrasaDemo783',
+  updatedPassword: 'BrasaDemo597',
+}
+
+export async function journey(c) {
+  const { page, mobile, mode, scene, chapter, reveal, scrollTo, hold, advance } = c
+  const d = page.locator('dialog[open]')
+  const menu = page.locator('#cardapio')
+  const top = page.locator('.site-header')
+  const selector = target => typeof target === 'string' ? page.locator(target).first() : target
+  const button = (name, scope = d) => scope.getByRole('button', { name, exact: typeof name === 'string' }).first()
+  const field = (name, scope = d) => scope.getByLabel(name, { exact: typeof name === 'string' }).first()
+  const option = (type, name, scope = d) => scope.getByRole(type, { name, exact: typeof name === 'string' }).first()
+  const waitFor = text => d.getByText(text, { exact: typeof text === 'string' }).first().waitFor()
+  const click = async locator => {
+    if (mobile) await locator.tap({ force: true })
+    else await locator.click({ force: true })
+    await advance(45)
+  }
+  const press = (name, scope) => click(button(name, scope))
+  const check = async (type, name, scope) => {
+    const input = option(type, name, scope)
+    if (!await input.isChecked()) await click(input)
+  }
+  const fill = (name, value, scope) => field(name, scope).fill(value)
+  const select = (name, value, scope) => field(name, scope).selectOption(value)
+  const close = () => press('Fechar janela')
+  const next = () => press('Continuar')
+  const cart = () => press(/^Abrir carrinho/, top)
+  const tab = (name) => press(name, d.getByRole('navigation', { name: 'Área do cliente' }))
+  const account = async (name = 'Entrar') => {
+    if (mobile) await press('Abrir menu', top)
+    await press(name, top)
+  }
+  async function mark(key, title, target, seconds, motion = false, fraction) {
+    if (target) await reveal(selector(target), fraction, mobile ? .63 : .56)
+    if (mode === 'stills' || mode === 'inspect') await advance(400)
+    await scene(key, title, { seconds, motion })
+  }
+  async function type(name, text, scope) {
+    const input = field(name, scope)
+    await input.fill('')
+    await input.focus()
+    const parts = text.match(/.{1,4}/gu)
+    for (const part of parts) {
+      await input.pressSequentially(part)
+      await hold(.10)
+    }
+  }
+  async function ending() {
+    await c.preloadMap()
+    chapter('Institucional, localização e encerramento')
+    await mark('how-to-order', 'Instruções de compra', '.how', 1.35)
+    await mark('about', 'Sobre e interior do estabelecimento', '#sobre', 1.8)
+    await mark('location', 'Localização e mapa incorporado', '#localizacao', 2)
+    await mark('footer', 'Horários e rodapé', '#horarios', 2.6)
+  }
+
+  if (mode === 'map-tail') {
+    await click(top.locator('.nav-order'))
+    await reveal(menu.locator('.menu-controls'), .07, 0)
+    await ending()
+    return
+  }
+
+  chapter('Hero cinematográfico')
+  if (mode !== 'video' && mode !== 'pilot') await advance(1450)
+  await scene('01-hero', 'Hero e flutuação dos ingredientes', { seconds: 3, motion: true, visible: page.locator('.hero-stage') })
+  await c.motionProof()
+  const travel = await page.evaluate(() => document.querySelector('.hero-track').offsetHeight - document.querySelector('.hero-stage').offsetHeight)
+  const assembled = mobile ? .90 : .345
+  const part = mobile ? .52 : .19
+  await scrollTo(travel * part, 1.75)
+  await scene('02-hero-assembly', 'Montagem do Brasa Signature', { seconds: .55, motion: true })
+  await scrollTo(travel * assembled, 1.7)
+  const measured = Number(await page.locator('.hero-stage').getAttribute('data-progress'))
+  assert.ok(Math.abs(measured - assembled) < .035, `Progresso GSAP ${measured} / ${assembled}`)
+  await scene('03-hero-assembled', 'Hambúrguer montado', { seconds: 1.2, motion: true })
+  if (!mobile) {
+    await scrollTo(travel * .63, 1.8)
+    await scene('04-hero-travel', 'Deslocamento lateral e história no desktop', { seconds: 1.2, motion: true })
+    await scrollTo(travel * .84, 1.2)
+    await scene('05-hero-continuity', 'Continuidade cinematográfica', { seconds: .9, motion: true })
+  }
+  if (mode === 'pilot') return
+
+  chapter('Categorias e campanhas gastronômicas')
+  for (const [key, title, target, seconds, motion] of [
+    ['categories', 'Categorias gastronômicas', '.category-rail', 1.35],
+    ['popular', 'Os mais pedidos', '.popular .section-heading', 1.7],
+    ['campaign-burgers', 'Campanha de hambúrgueres', '.campaign-burgers', 1.5],
+    ['campaign-pizzas', 'Campanha de pizzas', '.campaign-pizzas', 1.5],
+    ['beverages', 'Bebidas e latas flutuantes', '#bebidas', 2.7, true],
+    ['campaign-sides', 'Campanha de porções', '.campaign-sides', 1.5],
+    ['campaign-combos', 'Campanha de combos', '#combos', 1.5],
+    ['campaign-desserts', 'Campanha de sobremesas', '.campaign-desserts', 1.5],
+  ]) {
+    if (motion) {
+      await reveal(selector('#bebidas'), .025, .65)
+      await c.assets()
+      const transform = await page.locator('.can-float').first().evaluate(node => node.style.transform)
+      await mark(key, title, undefined, seconds, motion)
+      assert.notEqual(await page.locator('.can-float').first().evaluate(node => node.style.transform), transform)
+    } else await mark(key, title, target, seconds)
+  }
+
+  chapter('Cardápio digital, filtros e busca')
+  if (mobile) {
+    await press('Abrir menu', top)
+    await scene('navigation', 'Menu mobile aberto', { seconds: 1.35 })
+    await click(top.getByRole('navigation', { name: 'Navegação mobile' }).getByRole('link', { name: 'Cardápio' }))
+  } else await click(top.locator('.nav-order'))
+  await mark('menu', 'Cardápio e navegação entre categorias', '#cardapio .section-heading', 1.65)
+  await press('Bebidas', menu)
+  await mark('menu-drinks', 'Cardápio na categoria Bebidas', '#cardapio .menu-categories', 1.1)
+  await press('Sobremesas', menu)
+  await scene('menu-desserts', 'Cardápio na categoria Sobremesas', { seconds: 1.15 })
+  await press('Tudo', menu)
+  await type('Buscar no cardápio', 'pepperoni', menu)
+  await mark('search', 'Busca por Pepperoni', '#cardapio .menu-controls', 1.4)
+  await press('Limpar busca', menu)
+  await select(/Filtrar/, 'offers', menu)
+  await select(/Ordenar/, 'asc', menu)
+  await mark('filters', 'Ofertas filtradas e ordenadas por preço', '#cardapio .menu-controls', 1.5)
+  await select(/Filtrar/, 'all', menu)
+  await select(/Ordenar/, 'featured', menu)
+  await press('Burgers & lanches', menu)
+
+  chapter('Personalização de hambúrguer, pizza e combo')
+  await press('Ver detalhes de Brasa Signature', menu)
+  await mark('product-details', 'Detalhes, ingredientes e preço inicial do Brasa Signature', undefined, 1.7)
+  if (mobile) await reveal(d.getByText('Adicionais', { exact: true }), .10)
+  await check('checkbox', /^Bacon extra/)
+  await check('checkbox', 'Sem tomate')
+  await mark('product-customization', 'Bacon extra e retirada de tomate', mobile ? d.getByText('Adicionais', { exact: true }) : undefined, 1.6)
+  await fill(/^Observações/, 'Molho à parte')
+  await reveal(d.locator('.custom-actions'), .67)
+  await press('Aumentar quantidade')
+  await scene('product-total', 'Observação, quantidade e preço atualizado', { seconds: 1.45 })
+  await press(/^Adicionar ao carrinho/)
+  await hold(.75)
+  await press('Pizzas', menu)
+  await press('Personalizar Pepperoni', menu)
+  await select(/^Tamanho/, 'm')
+  await select(/Divisão de sabores/, 'split')
+  await select(/Segundo sabor/, 'brasa-bbq')
+  await select(/^Borda/, 'catupiry')
+  await check('checkbox', /^Mozzarella extra/)
+  await mark('pizza-customization', 'Pizza média meio a meio, borda de Catupiry e adicional', mobile ? d.getByText('Monte sua pizza', { exact: true }) : undefined, 1.85)
+  await reveal(d.locator('.custom-actions'), .70)
+  await press(/^Adicionar ao carrinho/)
+  await press('Combos', menu)
+  await press('Personalizar Combo Brasa Individual', menu)
+  await select(/^Refrigerante 1/, 'brasa-orange')
+  await mark('combo-customization', 'Personalização do Combo Brasa Individual', mobile ? d.getByText('Monte seu combo', { exact: true }) : undefined, 1.55)
+  await press(/^Adicionar ao carrinho/)
+  await press('Bebidas', menu)
+  await press('Personalizar Brasa Cola 350 ml', menu)
+  await press(/^Adicionar ao carrinho/)
+  await hold(.8)
+
+  chapter('Carrinho, edição, valores e cupom')
+  await cart()
+  await mark('cart', 'Carrinho preenchido com quatro produtos', undefined, 1.9)
+  await press('Editar Brasa Signature')
+  await check('checkbox', /^Cheddar extra/)
+  await mark('cart-edit', 'Edição de personalização de um item existente', mobile ? d.getByText('Adicionais', { exact: true }) : undefined, 1.25)
+  await press(/^Salvar alterações/)
+  await click(d.locator('[data-cart-item="brasa-signature"]').getByRole('button', { name: 'Aumentar quantidade' }))
+  await reveal(d.locator('.coupon-form'), .08)
+  await type('Cupom promocional', 'BRASA10')
+  await press('Aplicar')
+  await waitFor('Cupom aplicado.')
+  await mark('cart-coupon', 'Cupom aplicado, subtotal, taxa, desconto e total', d.locator('.coupon-form'), 2.05)
+
+  chapter('Autenticação e cadastro durante a compra')
+  await press('Finalizar pedido')
+  await mark('checkout-auth', 'Solicitação de conta durante a finalização', undefined, 2)
+  await press('Criar conta')
+  await mark('register', 'Cadastro demonstrativo', undefined, 1.55)
+  await type('Nome completo', profile.name)
+  await type('E-mail', profile.email)
+  await fill('Telefone com DDD', profile.telephone)
+  await fill('Senha fictícia', profile.password)
+  await fill('Confirme a senha', profile.password)
+  if (mobile) await mark('register-fields', 'Cadastro preenchido com senha mascarada', d.locator('input[name="password"]'), 1.25)
+  await press('Criar minha conta')
+  await d.locator('.checkout-form').waitFor()
+  await mark('checkout-identification', 'Retomada do checkout e preenchimento a partir do perfil', undefined, 2.05)
+
+  chapter('Recebimento, pagamentos e revisão')
+  await next()
+  await check('radio', 'Retirada')
+  await mark('checkout-pickup', 'Opção de retirada com taxa zerada', undefined, 1.45)
+  await check('radio', 'Entrega')
+  await fill(/^CEP/, '00000000')
+  await type(/Rua/, 'Rua Cenográfica')
+  await fill(/^Número/, '100')
+  await fill(/^Bairro/, 'Bairro Ilustrativo')
+  await fill(/^Cidade/, 'Cidade Exemplo')
+  await fill(/^Complemento/, 'Unidade fictícia')
+  await mark('checkout-delivery', 'Endereço fictício e modalidade de entrega', d.getByLabel(/^CEP/), 1.85)
+  await next()
+  await waitFor(/Representação ilustrativa/)
+  await mark('payment-pix', 'Pix demonstrativo', mobile ? d.locator('.payment-preview') : undefined, 1.7)
+  await check('radio', 'Cartão de crédito de teste')
+  await press('Utilizar cartão de teste')
+  await mark('payment-card', 'Cartão de teste selecionado', mobile ? d.locator('.payment-preview') : undefined, 1.75)
+  await check('radio', 'Dinheiro na entrega')
+  await check('checkbox', 'Preciso de troco')
+  await fill(/^Troco para/, '500,00')
+  await mark('payment-cash', 'Dinheiro na entrega e troco simulado', mobile ? d.getByRole('group', { name: 'Troco' }) : undefined, 1.55)
+  await check('radio', 'Pix demonstrativo')
+  await next()
+  await mark('checkout-review', 'Revisão dos itens e personalizações preservados', undefined, 1.9)
+  await mark('checkout-totals', 'Revisão financeira e de entrega', d.locator('.review-details'), 1.75)
+
+  chapter('Confirmação e acompanhamento')
+  await press('Confirmar pedido demonstrativo')
+  await d.locator('.order-id').waitFor()
+  const orderId = await d.locator('.order-id').textContent()
+  await mark('order-confirmation', 'Confirmação, número e resumo do pedido', undefined, 2.25)
+  await press('Acompanhar pedido')
+  await d.locator('.order-progress').waitFor()
+  await mark('order-tracking', 'Acompanhamento do pedido', d.locator('.order-progress'), 2)
+  await advance(24500)
+  await mark('order-progress', 'Progresso demonstrativo em preparo', undefined, 1.65)
+
+  chapter('Perfil, favoritos e endereços')
+  await tab('Meu perfil')
+  await mark('profile', 'Perfil e indicadores calculados a partir do pedido', mobile ? d.locator('.account-overview') : undefined, 1.8)
+  if (mobile) await mark('account-menu', 'Menu da área do cliente', d.locator('.account-navigation'), 1.4)
+  await tab('Meus dados')
+  await press('Editar dados')
+  await fill('Nome completo', 'Cliente de Portfólio')
+  await mark('profile-edit', 'Edição de nome, e-mail e telefone', mobile ? d.locator('.account-form') : undefined, 1.55)
+  await press('Salvar dados')
+  await mark('profile-saved', 'Confirmação de dados atualizados', mobile ? d.locator('.account-data') : undefined, 1.6)
+  await tab('Meus endereços')
+  await press('Adicionar endereço')
+  await fill('Identificação', 'Estúdio fictício')
+  await fill('CEP', '00000000')
+  await fill('Rua', 'Avenida Ilustrativa')
+  await fill('Número', '420')
+  await fill('Complemento (opcional)', 'Sala de demonstração')
+  await fill('Bairro', 'Distrito Exemplo')
+  await fill('Cidade', 'Cidade Exemplo')
+  await select('Estado', 'SP')
+  await fill('Ponto de referência (opcional)', 'Praça Cenográfica')
+  await mark('address-form', 'Cadastro de endereço fictício', mobile ? d.locator('.account-form') : undefined, 1.65)
+  await press('Salvar endereço')
+  await mark('addresses', 'Endereço salvo e definido como principal', mobile ? d.locator('.account-list') : undefined, 1.9)
+  await tab('Senha e sessão')
+  await mark('security', 'Configurações de conta e sessão local', mobile ? d.locator('.account-panel h3') : undefined, 1.55)
+  await press('Alterar senha')
+  await fill('Senha atual', profile.password)
+  await fill('Nova senha', profile.updatedPassword)
+  await fill('Confirme a nova senha', profile.updatedPassword)
+  await mark('password-change', 'Alteração de senha demonstrativa', mobile ? d.locator('.account-form') : undefined, 1.3)
+  await press('Salvar nova senha')
+  await waitFor('Senha demonstrativa atualizada.')
+  await mark('password-saved', 'Senha demonstrativa atualizada', mobile ? d.locator('.account-success') : undefined, 1.35)
+
+  chapter('Histórico, recompra e endereço salvo')
+  await tab('Meus pedidos')
+  await mark('order-history', 'Histórico com pedido vinculado à conta', mobile ? d.locator('.order-list') : undefined, 1.75)
+  await press(/Ver detalhes BS-/)
+  await waitFor(orderId)
+  await mark('order-details', 'Detalhes, pagamento e personalizações do pedido', mobile ? d.locator('.success-heading') : undefined, 1.9)
+  await press('Pedir novamente')
+  await hold(.85)
+  await press('Finalizar pedido')
+  await next()
+  const savedAddress = field('Endereço salvo')
+  const optionValue = await savedAddress.locator('option').filter({ hasText: 'Estúdio fictício' }).getAttribute('value')
+  await savedAddress.selectOption('')
+  await savedAddress.selectOption(optionValue)
+  assert.equal(await field(/^Rua/).inputValue(), 'Avenida Ilustrativa')
+  await mark('checkout-saved-address', 'Seleção do endereço principal no checkout', savedAddress, 1.8)
+  await close()
+  await click(top.locator('.nav-order'))
+  await press('Favoritar Brasa Signature', menu)
+  await press('Exibir meus favoritos', menu)
+  await mark('menu-favorites', 'Filtro de favoritos no cardápio', '#cardapio .menu-controls', 1.55)
+  if (mobile) {
+    await press('Abrir menu', top)
+    await scene('account-navbar', 'Usuário autenticado no menu mobile', { seconds: 1.3 })
+    await press(/^Olá,/, top)
+  } else {
+    await scene('account-navbar', 'Usuário autenticado na navbar', { seconds: 1.3 })
+    await account(/^Olá,/)
+  }
+  await tab('Favoritos')
+  await mark('favorites', 'Produto favoritado na área do cliente', mobile ? d.locator('.account-favorites') : undefined, 1.7)
+
+  chapter('Logout, recuperação e retorno à conta')
+  await tab('Sair da conta')
+  await mark('logout', 'Sessão encerrada', undefined, 1.25)
+  await account()
+  await mark('login', 'Interface de login demonstrativo', undefined, 1.8)
+  await press('Esqueci minha senha')
+  await fill('E-mail', profile.email)
+  await mark('recovery', 'Recuperação local sem envio de e-mail', undefined, 1.7)
+  await press('Continuar recuperação')
+  await mark('password-reset', 'Redefinição local da senha fictícia', undefined, 1.25)
+  await fill('Nova senha', profile.password)
+  await fill('Confirme a nova senha', profile.password)
+  await press('Salvar nova senha')
+  await waitFor('Senha redefinida. Entre com sua nova senha.')
+  await type('E-mail', profile.email)
+  await fill('Senha fictícia', profile.password)
+  await mark('relogin', 'Novo login com senha mascarada', undefined, 1.4)
+  await press('Entrar')
+  await d.locator('.account-overview').waitFor()
+  await tab('Meus pedidos')
+  await waitFor(orderId)
+  await mark('history-persisted', 'Mesmo pedido recuperado após novo login', mobile ? d.locator('.order-list') : undefined, 1.8)
+  await tab('Meus endereços')
+  await waitFor('Estúdio fictício')
+  await mark('address-persisted', 'Mesmo endereço após novo login', mobile ? d.locator('.account-list') : undefined, 1.35)
+  await tab('Sair da conta')
+  await account()
+  await press('Acessar conta demonstrativa')
+  await waitFor('cliente@brasa.example')
+  await mark('demo-account', 'Acesso de um clique à conta demonstrativa', mobile ? d.locator('.account-overview') : undefined, 1.35)
+  await tab('Sair da conta')
+
+  await ending()
+  if (mode !== 'video') {
+    await press('Política de Privacidade', page.locator('.footer-base'))
+    await mark('privacy', 'Política de privacidade e dados da demonstração')
+    await close()
+    await press('Termos de Uso', page.locator('.footer-base'))
+    await mark('terms', 'Termos de uso da demonstração')
+    await close()
+  }
+}

@@ -6,6 +6,7 @@ export const siteConfig = {
 };
 
 const blacklineAssets = "./portfolio-blackline";
+const brasaAssets = "./portfolio-brasa";
 const formaAssets = "./portfolio-forma";
 const allureAssets = "./portfolio-allure";
 
@@ -47,6 +48,48 @@ export const projectPresentations = [
         label: "Mobile",
         poster: `${blacklineAssets}/capas/blackline-mobile-hero.webp`,
         src: `${blacklineAssets}/videos/blackline-mobile.mp4`,
+        width: 780,
+        height: 1688,
+      },
+    ],
+  },
+  {
+    name: "Brasa Steak — Restaurante e Delivery",
+    category: "Cardápio Digital",
+    categoryDescription: "um site de pedidos com personalização de pratos, pagamento online e acompanhamento da entrega.",
+    url: "https://brasa-steak.onrender.com/",
+    linkLabel: "Acessar site",
+    budgetLinkLabel: "Solicite seu orçamento",
+    showcaseLayout: "monitor-phone",
+    showcases: [
+      ["01", "Início"],
+      ["02", "Destaques do cardápio"],
+      ["03", "Cardápio digital"],
+      ["04", "Personalização do pedido"],
+      ["05", "Carrinho"],
+      ["06", "Revisão do pedido"],
+      ["07", "Acompanhamento do pedido"],
+      ["08", "Rodapé"],
+    ].map(([number, label]) => ({
+      label,
+      src: `${brasaAssets}/showcases/brasa-steak-showcase-${number}.webp`,
+      width: 1600,
+      height: 900,
+    })),
+    videos: [
+      {
+        device: "desktop",
+        label: "Desktop",
+        poster: `${brasaAssets}/capas/brasa-steak-desktop-hero.webp`,
+        src: `${brasaAssets}/videos/brasa-steak-desktop.mp4`,
+        width: 1920,
+        height: 1080,
+      },
+      {
+        device: "mobile",
+        label: "Mobile",
+        poster: `${brasaAssets}/capas/brasa-steak-mobile-hero.webp`,
+        src: `${brasaAssets}/videos/brasa-steak-mobile-780x1688.mp4`,
         width: 780,
         height: 1688,
       },

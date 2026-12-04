@@ -1,0 +1,784 @@
+{
+  "routes": [
+    "#cardapio",
+    "#cardapio/burgers",
+    "#cardapio/combos",
+    "#cardapio/desserts",
+    "#cardapio/drinks",
+    "#cardapio/pizzas",
+    "#conta",
+    "#conta/dados",
+    "#conta/enderecos",
+    "#conta/favoritos",
+    "#conta/pedidos",
+    "#conta/pedidos/<id>",
+    "#conta/pedidos/<id>/acompanhar",
+    "#conta/seguranca",
+    "#inicio"
+  ],
+  "groups": 12,
+  "states": [
+    {
+      "key": "01-hero",
+      "title": "Hero e flutuação dos ingredientes",
+      "chapter": "Hero cinematográfico",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "02-hero-assembly",
+      "title": "Montagem do Brasa Signature",
+      "chapter": "Hero cinematográfico",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "03-hero-assembled",
+      "title": "Hambúrguer montado",
+      "chapter": "Hero cinematográfico",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "04-hero-travel",
+      "title": "Deslocamento lateral e história no desktop",
+      "chapter": "Hero cinematográfico",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": false,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "05-hero-continuity",
+      "title": "Continuidade cinematográfica",
+      "chapter": "Hero cinematográfico",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": false,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "categories",
+      "title": "Categorias gastronômicas",
+      "chapter": "Categorias e campanhas gastronômicas",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "popular",
+      "title": "Os mais pedidos",
+      "chapter": "Categorias e campanhas gastronômicas",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "campaign-burgers",
+      "title": "Campanha de hambúrgueres",
+      "chapter": "Categorias e campanhas gastronômicas",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "campaign-pizzas",
+      "title": "Campanha de pizzas",
+      "chapter": "Categorias e campanhas gastronômicas",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "beverages",
+      "title": "Bebidas e latas flutuantes",
+      "chapter": "Categorias e campanhas gastronômicas",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "campaign-sides",
+      "title": "Campanha de porções",
+      "chapter": "Categorias e campanhas gastronômicas",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "campaign-combos",
+      "title": "Campanha de combos",
+      "chapter": "Categorias e campanhas gastronômicas",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "campaign-desserts",
+      "title": "Campanha de sobremesas",
+      "chapter": "Categorias e campanhas gastronômicas",
+      "hash": "#inicio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "menu",
+      "title": "Cardápio e navegação entre categorias",
+      "chapter": "Cardápio digital, filtros e busca",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "menu-drinks",
+      "title": "Cardápio na categoria Bebidas",
+      "chapter": "Cardápio digital, filtros e busca",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "menu-desserts",
+      "title": "Cardápio na categoria Sobremesas",
+      "chapter": "Cardápio digital, filtros e busca",
+      "hash": "#cardapio/desserts",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "search",
+      "title": "Busca por Pepperoni",
+      "chapter": "Cardápio digital, filtros e busca",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "filters",
+      "title": "Ofertas filtradas e ordenadas por preço",
+      "chapter": "Cardápio digital, filtros e busca",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "product-details",
+      "title": "Detalhes, ingredientes e preço inicial do Brasa Signature",
+      "chapter": "Personalização de hambúrguer, pizza e combo",
+      "hash": "#cardapio/burgers",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "product-customization",
+      "title": "Bacon extra e retirada de tomate",
+      "chapter": "Personalização de hambúrguer, pizza e combo",
+      "hash": "#cardapio/burgers",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "product-total",
+      "title": "Observação, quantidade e preço atualizado",
+      "chapter": "Personalização de hambúrguer, pizza e combo",
+      "hash": "#cardapio/burgers",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "pizza-customization",
+      "title": "Pizza média meio a meio, borda de Catupiry e adicional",
+      "chapter": "Personalização de hambúrguer, pizza e combo",
+      "hash": "#cardapio/pizzas",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "combo-customization",
+      "title": "Personalização do Combo Brasa Individual",
+      "chapter": "Personalização de hambúrguer, pizza e combo",
+      "hash": "#cardapio/combos",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "cart",
+      "title": "Carrinho preenchido com quatro produtos",
+      "chapter": "Carrinho, edição, valores e cupom",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "cart-edit",
+      "title": "Edição de personalização de um item existente",
+      "chapter": "Carrinho, edição, valores e cupom",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "cart-coupon",
+      "title": "Cupom aplicado, subtotal, taxa, desconto e total",
+      "chapter": "Carrinho, edição, valores e cupom",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "checkout-auth",
+      "title": "Solicitação de conta durante a finalização",
+      "chapter": "Autenticação e cadastro durante a compra",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "register",
+      "title": "Cadastro demonstrativo",
+      "chapter": "Autenticação e cadastro durante a compra",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "checkout-identification",
+      "title": "Retomada do checkout e preenchimento a partir do perfil",
+      "chapter": "Autenticação e cadastro durante a compra",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "checkout-pickup",
+      "title": "Opção de retirada com taxa zerada",
+      "chapter": "Recebimento, pagamentos e revisão",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "checkout-delivery",
+      "title": "Endereço fictício e modalidade de entrega",
+      "chapter": "Recebimento, pagamentos e revisão",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "payment-pix",
+      "title": "Pix demonstrativo",
+      "chapter": "Recebimento, pagamentos e revisão",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "payment-card",
+      "title": "Cartão de teste selecionado",
+      "chapter": "Recebimento, pagamentos e revisão",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "payment-cash",
+      "title": "Dinheiro na entrega e troco simulado",
+      "chapter": "Recebimento, pagamentos e revisão",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "checkout-review",
+      "title": "Revisão dos itens e personalizações preservados",
+      "chapter": "Recebimento, pagamentos e revisão",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "checkout-totals",
+      "title": "Revisão financeira e de entrega",
+      "chapter": "Recebimento, pagamentos e revisão",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "order-confirmation",
+      "title": "Confirmação, número e resumo do pedido",
+      "chapter": "Confirmação e acompanhamento",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "order-tracking",
+      "title": "Acompanhamento do pedido",
+      "chapter": "Confirmação e acompanhamento",
+      "hash": "#conta/pedidos/<id>/acompanhar",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "order-progress",
+      "title": "Progresso demonstrativo em preparo",
+      "chapter": "Confirmação e acompanhamento",
+      "hash": "#conta/pedidos/<id>/acompanhar",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "profile",
+      "title": "Perfil e indicadores calculados a partir do pedido",
+      "chapter": "Perfil, favoritos e endereços",
+      "hash": "#conta",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "profile-edit",
+      "title": "Edição de nome, e-mail e telefone",
+      "chapter": "Perfil, favoritos e endereços",
+      "hash": "#conta/dados",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "profile-saved",
+      "title": "Confirmação de dados atualizados",
+      "chapter": "Perfil, favoritos e endereços",
+      "hash": "#conta/dados",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "address-form",
+      "title": "Cadastro de endereço fictício",
+      "chapter": "Perfil, favoritos e endereços",
+      "hash": "#conta/enderecos",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "addresses",
+      "title": "Endereço salvo e definido como principal",
+      "chapter": "Perfil, favoritos e endereços",
+      "hash": "#conta/enderecos",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "security",
+      "title": "Configurações de conta e sessão local",
+      "chapter": "Perfil, favoritos e endereços",
+      "hash": "#conta/seguranca",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "password-change",
+      "title": "Alteração de senha demonstrativa",
+      "chapter": "Perfil, favoritos e endereços",
+      "hash": "#conta/seguranca",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "password-saved",
+      "title": "Senha demonstrativa atualizada",
+      "chapter": "Perfil, favoritos e endereços",
+      "hash": "#conta/seguranca",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "order-history",
+      "title": "Histórico com pedido vinculado à conta",
+      "chapter": "Histórico, recompra e endereço salvo",
+      "hash": "#conta/pedidos",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "order-details",
+      "title": "Detalhes, pagamento e personalizações do pedido",
+      "chapter": "Histórico, recompra e endereço salvo",
+      "hash": "#conta/pedidos/<id>",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "checkout-saved-address",
+      "title": "Seleção do endereço principal no checkout",
+      "chapter": "Histórico, recompra e endereço salvo",
+      "hash": "#cardapio/drinks",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "menu-favorites",
+      "title": "Filtro de favoritos no cardápio",
+      "chapter": "Histórico, recompra e endereço salvo",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "account-navbar",
+      "title": "Usuário autenticado na navbar",
+      "chapter": "Histórico, recompra e endereço salvo",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "favorites",
+      "title": "Produto favoritado na área do cliente",
+      "chapter": "Histórico, recompra e endereço salvo",
+      "hash": "#conta/favoritos",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "logout",
+      "title": "Sessão encerrada",
+      "chapter": "Logout, recuperação e retorno à conta",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "login",
+      "title": "Interface de login demonstrativo",
+      "chapter": "Logout, recuperação e retorno à conta",
+      "hash": "#conta",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "recovery",
+      "title": "Recuperação local sem envio de e-mail",
+      "chapter": "Logout, recuperação e retorno à conta",
+      "hash": "#conta",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "password-reset",
+      "title": "Redefinição local da senha fictícia",
+      "chapter": "Logout, recuperação e retorno à conta",
+      "hash": "#conta",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "relogin",
+      "title": "Novo login com senha mascarada",
+      "chapter": "Logout, recuperação e retorno à conta",
+      "hash": "#conta",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "history-persisted",
+      "title": "Mesmo pedido recuperado após novo login",
+      "chapter": "Logout, recuperação e retorno à conta",
+      "hash": "#conta/pedidos",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "address-persisted",
+      "title": "Mesmo endereço após novo login",
+      "chapter": "Logout, recuperação e retorno à conta",
+      "hash": "#conta/enderecos",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "demo-account",
+      "title": "Acesso de um clique à conta demonstrativa",
+      "chapter": "Logout, recuperação e retorno à conta",
+      "hash": "#conta",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "how-to-order",
+      "title": "Instruções de compra",
+      "chapter": "Institucional, localização e encerramento",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "about",
+      "title": "Sobre e interior do estabelecimento",
+      "chapter": "Institucional, localização e encerramento",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "location",
+      "title": "Localização e mapa incorporado",
+      "chapter": "Institucional, localização e encerramento",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "footer",
+      "title": "Horários e rodapé",
+      "chapter": "Institucional, localização e encerramento",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "privacy",
+      "title": "Política de privacidade e dados da demonstração",
+      "chapter": "Institucional, localização e encerramento",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": false
+    },
+    {
+      "key": "terms",
+      "title": "Termos de uso da demonstração",
+      "chapter": "Institucional, localização e encerramento",
+      "hash": "#cardapio",
+      "desktop": true,
+      "mobile": true,
+      "screenshot": true,
+      "video": false
+    },
+    {
+      "key": "navigation",
+      "title": "Menu mobile aberto",
+      "chapter": "Cardápio digital, filtros e busca",
+      "hash": "#inicio",
+      "desktop": false,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "register-fields",
+      "title": "Cadastro preenchido com senha mascarada",
+      "chapter": "Autenticação e cadastro durante a compra",
+      "hash": "#cardapio/drinks",
+      "desktop": false,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    },
+    {
+      "key": "account-menu",
+      "title": "Menu da área do cliente",
+      "chapter": "Perfil, favoritos e endereços",
+      "hash": "#conta",
+      "desktop": false,
+      "mobile": true,
+      "screenshot": true,
+      "video": true
+    }
+  ],
+  "chapters": [
+    [
+      "Hero cinematográfico",
+      "Abrir a raiz e rolar a Hero; esperar a entrada e comparar os pontos de montagem.",
+      "Vitrine"
+    ],
+    [
+      "Categorias e campanhas gastronômicas",
+      "Rolar até o bloco, pela ordem da página; aguardar as revelações e a flutuação.",
+      "Vitrine"
+    ],
+    [
+      "Cardápio digital, filtros e busca",
+      "Acessar Cardápio/Fazer pedido; trocar categorias; usar busca, filtro e ordenação.",
+      "Descoberta"
+    ],
+    [
+      "Personalização de hambúrguer, pizza e combo",
+      "Abrir os produtos reais; alterar escolhas, quantidade e observações; adicionar ao carrinho.",
+      "Venda"
+    ],
+    [
+      "Carrinho, edição, valores e cupom",
+      "Abrir o carrinho preenchido; editar item, ajustar quantidade e aplicar BRASA10.",
+      "Venda"
+    ],
+    [
+      "Autenticação e cadastro durante a compra",
+      "Finalizar carrinho como visitante; abrir cadastro, usar dados fictícios e prosseguir.",
+      "Conversão"
+    ],
+    [
+      "Recebimento, pagamentos e revisão",
+      "Avançar no checkout e alternar retirada/entrega, Pix/cartão/dinheiro. Revisar o total.",
+      "Conversão"
+    ],
+    [
+      "Confirmação e acompanhamento",
+      "Confirmar pedido demonstrativo e abrir acompanhamento pelo botão existente.",
+      "Pós-venda"
+    ],
+    [
+      "Perfil, favoritos e endereços",
+      "Abrir a navegação da conta, editar dados e salvar um endereço fictício.",
+      "Relacionamento"
+    ],
+    [
+      "Histórico, recompra e endereço salvo",
+      "Abrir histórico, acessar detalhes, repetir pedido, selecionar endereço e favoritar.",
+      "Retenção"
+    ],
+    [
+      "Logout, recuperação e retorno à conta",
+      "Sair pela conta, redefinir senha localmente, entrar novamente e conferir o histórico.",
+      "Retenção"
+    ],
+    [
+      "Institucional, localização e encerramento",
+      "Retornar à página, rolar até o mapa e rodapé. Abrir termos e privacidade.",
+      "Confiança"
+    ]
+  ]
+}

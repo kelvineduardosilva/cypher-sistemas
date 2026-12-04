@@ -1,0 +1,154 @@
+[
+  {
+    "file": "videos/brasa-steak-desktop.mp4",
+    "duration": 131.066667,
+    "width": 1920,
+    "height": 1080,
+    "checkpoints": [
+      {
+        "target": 5.24266668,
+        "currentTime": 5.242666,
+        "readyState": 4
+      },
+      {
+        "target": 28.83466674,
+        "currentTime": 28.834666,
+        "readyState": 4
+      },
+      {
+        "target": 52.4266668,
+        "currentTime": 52.426666,
+        "readyState": 4
+      },
+      {
+        "target": 76.01866686,
+        "currentTime": 76.018666,
+        "readyState": 4
+      },
+      {
+        "target": 99.61066692,
+        "currentTime": 99.610666,
+        "readyState": 4
+      },
+      {
+        "target": 123.20266697999999,
+        "currentTime": 123.202666,
+        "readyState": 4
+      }
+    ]
+  },
+  {
+    "file": "videos/brasa-steak-mobile.mp4",
+    "duration": 147.066667,
+    "width": 1170,
+    "height": 2532,
+    "checkpoints": [
+      {
+        "target": 5.88266668,
+        "currentTime": 5.882666,
+        "readyState": 4
+      },
+      {
+        "target": 32.35466674,
+        "currentTime": 32.354666,
+        "readyState": 4
+      },
+      {
+        "target": 58.8266668,
+        "currentTime": 58.826666,
+        "readyState": 4
+      },
+      {
+        "target": 85.29866686,
+        "currentTime": 85.298666,
+        "readyState": 4
+      },
+      {
+        "target": 111.77066692,
+        "currentTime": 111.770666,
+        "readyState": 4
+      },
+      {
+        "target": 138.24266698,
+        "currentTime": 138.242666,
+        "readyState": 4
+      }
+    ]
+  },
+  {
+    "file": "animations/brasa-steak-showcase-animated.mp4",
+    "duration": 90,
+    "width": 2160,
+    "height": 1120,
+    "checkpoints": [
+      {
+        "target": 3.6,
+        "currentTime": 3.6,
+        "readyState": 4
+      },
+      {
+        "target": 19.8,
+        "currentTime": 19.8,
+        "readyState": 4
+      },
+      {
+        "target": 36,
+        "currentTime": 36,
+        "readyState": 4
+      },
+      {
+        "target": 52.199999999999996,
+        "currentTime": 52.199999,
+        "readyState": 4
+      },
+      {
+        "target": 68.4,
+        "currentTime": 68.4,
+        "readyState": 4
+      },
+      {
+        "target": 84.6,
+        "currentTime": 84.6,
+        "readyState": 4
+      }
+    ]
+  },
+  {
+    "file": "animations/brasa-steak-showcase-animated-transparent.webm",
+    "duration": 90,
+    "width": 2160,
+    "height": 1120,
+    "checkpoints": [
+      {
+        "target": 3.6,
+        "currentTime": 3.6,
+        "readyState": 4
+      },
+      {
+        "target": 19.8,
+        "currentTime": 19.8,
+        "readyState": 4
+      },
+      {
+        "target": 36,
+        "currentTime": 36,
+        "readyState": 4
+      },
+      {
+        "target": 52.199999999999996,
+        "currentTime": 52.199999,
+        "readyState": 4
+      },
+      {
+        "target": 68.4,
+        "currentTime": 68.4,
+        "readyState": 4
+      },
+      {
+        "target": 84.6,
+        "currentTime": 84.6,
+        "readyState": 4
+      }
+    ]
+  }
+]

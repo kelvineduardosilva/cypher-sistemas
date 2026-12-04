@@ -1,0 +1,438 @@
+﻿[
+    {
+        "path":  "index.html",
+        "sha256":  "91C7DB341206222A74A647E0DD45E368D4F241B20E221292B7F09318CD06A820"
+    },
+    {
+        "path":  "package.json",
+        "sha256":  "0ED18C725F3323A05C1D1B270F7666B8423976FCEC317D1D9D5B7A8B4EEEA459"
+    },
+    {
+        "path":  "package-lock.json",
+        "sha256":  "A4A549062EA8175943289E8D0E5E2BBE5FA149FF81E4773D5A1C2FB9BACC722F"
+    },
+    {
+        "path":  "public\\assets\\beverages\\agua.webp",
+        "sha256":  "B9C7F7969CAF0C8AD8732278BB8EF5BA0DE08777148AF21C1F3F9C0CC6934536"
+    },
+    {
+        "path":  "public\\assets\\beverages\\brasa-cola.webp",
+        "sha256":  "0984FD0F70B31186D39890D5F8AC9D3E39F0A12C8438DDC559DF860F0DE941D0"
+    },
+    {
+        "path":  "public\\assets\\beverages\\brasa-lemon.webp",
+        "sha256":  "E5C3F2A0F3781495B90DF092451F7F803D0203E2BB9A4DB2BAFE9028CC2BB767"
+    },
+    {
+        "path":  "public\\assets\\beverages\\brasa-orange.webp",
+        "sha256":  "D2E24BDDD730CEF667EC29E613993335FEADE014D1F55FDBF51E6191256D96C2"
+    },
+    {
+        "path":  "public\\assets\\beverages\\gelo.webp",
+        "sha256":  "A03109A65FC2449CE2511973807862E8D1DB0C5A1C6E30FFC56CDDD833E48219"
+    },
+    {
+        "path":  "public\\assets\\brand\\embalagens.webp",
+        "sha256":  "CDC72E725C6163875F94EEE9E3AF45792150ADD869C95D18FF57884EE731F6B1"
+    },
+    {
+        "path":  "public\\assets\\brand\\favicon.png",
+        "sha256":  "B82943B1E6CAC1756C4B59CE53678A27D4254A6CFCB5DE411A37E926508DD4D9"
+    },
+    {
+        "path":  "public\\assets\\brand\\logo.webp",
+        "sha256":  "1DB236A4614EAEB40037545682FB4502EA1578EBF5EAECD70B264625B8C25B0A"
+    },
+    {
+        "path":  "public\\assets\\campaigns\\bebidas.webp",
+        "sha256":  "F9FF94383B6B05903A083C673505215758D9C8899C0D633E0CE95F8D7DB37696"
+    },
+    {
+        "path":  "public\\assets\\campaigns\\combos.webp",
+        "sha256":  "CFC22516CB6427057A6B812974BE608E4B8FACEEA608905C3D8528B91CC04F64"
+    },
+    {
+        "path":  "public\\assets\\campaigns\\compartilhamento.jpg",
+        "sha256":  "5FF60507071234D2559E1326C860D5AD413209B1DBB9DBC1436FB5BC6086B768"
+    },
+    {
+        "path":  "public\\assets\\campaigns\\hamburgueres.webp",
+        "sha256":  "1D66D6895C9014E5298F06C307D750350CAAA5EA569004ACF30DD51EA19C7E81"
+    },
+    {
+        "path":  "public\\assets\\campaigns\\pizzas.webp",
+        "sha256":  "B009054011A7A12310D4EB7BC1B11D5FE1283C09E94665339A535230FB28D98C"
+    },
+    {
+        "path":  "public\\assets\\campaigns\\porcoes.webp",
+        "sha256":  "C5E0987AAA9177C699FB7F7973E86EC0FE10014B8E1916FFFFB4D75C5E8664CB"
+    },
+    {
+        "path":  "public\\assets\\campaigns\\sobremesas.webp",
+        "sha256":  "288A0E7B8C712FBE7A00A9DE0F57ADF309D33C475CAA2D27E282E3BA8EE71425"
+    },
+    {
+        "path":  "public\\assets\\hero\\backgrounds\\desktop.webp",
+        "sha256":  "EE460B4AA59C2DD9FF89E7FAB6C033BC031123E7A7F759F5DB0CE3EF26E37BA2"
+    },
+    {
+        "path":  "public\\assets\\hero\\backgrounds\\mobile.webp",
+        "sha256":  "6DF84E44110CAC2C2BC21235570CFFAAB317F9C706389AD01A63CAEDA7F8CFA7"
+    },
+    {
+        "path":  "public\\assets\\hero\\ingredients\\alface.webp",
+        "sha256":  "AF0A0D018764823EEDA6E261B22AC55C32DE6F2912E520AB6FC765A927146A26"
+    },
+    {
+        "path":  "public\\assets\\hero\\ingredients\\bacon.webp",
+        "sha256":  "664651357FF5E08ADACADA0B29DA6A69A540E3A05F8C3AE873A47C69295211DF"
+    },
+    {
+        "path":  "public\\assets\\hero\\ingredients\\carne.webp",
+        "sha256":  "C8FCC425DE4F6F2A375861A5AC4BDE06A979BDB48BEBE111A56FBE65526E8E82"
+    },
+    {
+        "path":  "public\\assets\\hero\\ingredients\\cheddar.webp",
+        "sha256":  "17726C989097A07FAC94B91FD263F11605128B0AF6DA6CADEBAC61F5A3EAD951"
+    },
+    {
+        "path":  "public\\assets\\hero\\ingredients\\molho.webp",
+        "sha256":  "37AAFDFA626E972047113F3273A65FACC9DE2D86EB37598FB94F9F741153990B"
+    },
+    {
+        "path":  "public\\assets\\hero\\ingredients\\pao-base.webp",
+        "sha256":  "5F44B53427A7A8A46E740CBC27AE934A4C144391B626A718949B7B06CF56AA7D"
+    },
+    {
+        "path":  "public\\assets\\hero\\ingredients\\pao-topo.webp",
+        "sha256":  "0D8E5F2DD3391C3BBEE75259D6727315B8687FA974122B0189D8360A3967DDF1"
+    },
+    {
+        "path":  "public\\assets\\hero\\ingredients\\tomate.webp",
+        "sha256":  "77E7D7125818CA88F2BC7FF212B5524E68333A69585895F519A2B9D8EF272730"
+    },
+    {
+        "path":  "public\\assets\\hero\\particles\\brasas.webp",
+        "sha256":  "BC7C2F09394C760442CA3FC9A2AA6F98E3534C4C82E80645989F07CEC097C208"
+    },
+    {
+        "path":  "public\\assets\\hero\\signature.webp",
+        "sha256":  "E6D565B6CC75825714A63541E47F3D684A718F0C6DD6B01CA20EE10E294A4097"
+    },
+    {
+        "path":  "public\\assets\\menu\\burgers\\bacon-fire.webp",
+        "sha256":  "A8535A50E368391698EBE7CF5E865122B44AABD4E88DC9A47086D284E12591A3"
+    },
+    {
+        "path":  "public\\assets\\menu\\burgers\\brasa-vegetal.webp",
+        "sha256":  "A1C7A25A10FC60E590AA5F19E48FB69CD985165B3B67BADDB36DE8B2295946FC"
+    },
+    {
+        "path":  "public\\assets\\menu\\burgers\\brasa-x-tudo.webp",
+        "sha256":  "6523B97EE9476913A70A74DF77125A74E786242ADDEAD98CDC4D6F6B80A5A1D1"
+    },
+    {
+        "path":  "public\\assets\\menu\\burgers\\classic-smash.webp",
+        "sha256":  "85EF1466A255579B0C0B8E89215EE1CDAE2C2ED5D0E09CF09B542AA55659CBFF"
+    },
+    {
+        "path":  "public\\assets\\menu\\burgers\\crispy-chicken.webp",
+        "sha256":  "7621D561E848231EF98D48A048A39C79BA475A97648886B846A16209C05CDDD4"
+    },
+    {
+        "path":  "public\\assets\\menu\\burgers\\double-brasa.webp",
+        "sha256":  "AFCAADBA1E8881116699138E2F1749BCB9CD6E752E46D7972BEFD38BDB41D935"
+    },
+    {
+        "path":  "public\\assets\\menu\\burgers\\hot-dog.webp",
+        "sha256":  "B89335767D099DE4A7A07ED8207EE89EFA1E1A2C81B9EB7744ED247A400621DA"
+    },
+    {
+        "path":  "public\\assets\\menu\\burgers\\smoke-bbq.webp",
+        "sha256":  "195FD1897089A4798A88E1128E4F87F8D51F9AB66B34051E246FFE1920FF4D2D"
+    },
+    {
+        "path":  "public\\assets\\menu\\burgers\\steak-sandwich.webp",
+        "sha256":  "BB644730DB1E4597ECA16A677EEEC2C11FDE8F0EF6505934605A89AF0AD12342"
+    },
+    {
+        "path":  "public\\assets\\menu\\combos\\brasa-duplo.webp",
+        "sha256":  "2B85BB3E0B22107D42B48C0F88E023456BFEA21A64A2CE27DF0FC9C3CC49A178"
+    },
+    {
+        "path":  "public\\assets\\menu\\combos\\brasa-individual.webp",
+        "sha256":  "4D77AA7AB41198B4C74F49C278B26D9428294890724F296648D624749D9ABDBE"
+    },
+    {
+        "path":  "public\\assets\\menu\\combos\\pizza-familia.webp",
+        "sha256":  "C9F654A723417AF6C700B94E5AB6828FA18A9931CF61581E187FC3372EECA7EA"
+    },
+    {
+        "path":  "public\\assets\\menu\\desserts\\brownie.webp",
+        "sha256":  "212FD4D020F76853769BE5D9908B3B939B83AE7393F9BDBE9E38D0146ACC5137"
+    },
+    {
+        "path":  "public\\assets\\menu\\desserts\\cheesecake.webp",
+        "sha256":  "BA9A7AFDD8AEC41E0BB7E899E539908B1AE96A39648219391E77EBDA8E8E3E0D"
+    },
+    {
+        "path":  "public\\assets\\menu\\desserts\\churros.webp",
+        "sha256":  "3FBF945A80564D94ADA54F383A27741381420402E18FDE81151FCDA1D4DAA0E3"
+    },
+    {
+        "path":  "public\\assets\\menu\\desserts\\petit-gateau.webp",
+        "sha256":  "A693169F8968764945F2CB4C675BD2D453D8C8BCDAF264C3760E2C43975E9160"
+    },
+    {
+        "path":  "public\\assets\\menu\\desserts\\sundae.webp",
+        "sha256":  "2DE12409B1E5374EBE0219C07E35B0D38DC1CA9DF2658690A4E5EE5027441387"
+    },
+    {
+        "path":  "public\\assets\\menu\\drinks\\agua-mineral.webp",
+        "sha256":  "B70F70A8CE9F5DB70FDFDDA0973181ED361A1C12176B01929149E4C3248602F8"
+    },
+    {
+        "path":  "public\\assets\\menu\\drinks\\cha-pessego.webp",
+        "sha256":  "63E46DCB7D2280FFAA48D3142502980D660E564622B4C6240137778366ABA003"
+    },
+    {
+        "path":  "public\\assets\\menu\\drinks\\limonada.webp",
+        "sha256":  "8553C43AD41DE72007A464BA83412220C6774FD8CF7A3C2E45A19EB166E4C5E9"
+    },
+    {
+        "path":  "public\\assets\\menu\\drinks\\milkshake-chocolate.webp",
+        "sha256":  "BD43FB9078C44898A6141D2C5CDBD2C6033378F596F3276311D9D92C0992B53D"
+    },
+    {
+        "path":  "public\\assets\\menu\\drinks\\milkshake-morango.webp",
+        "sha256":  "5E0A690E6BBC553C0A220F7F6B5C1326270FC691C88950D817EB22E7C2E70DBD"
+    },
+    {
+        "path":  "public\\assets\\menu\\drinks\\suco-laranja.webp",
+        "sha256":  "6D78603C9687FA466379FA718F4D08B76CCD7AD05B948B9C5AE727BD0273B305"
+    },
+    {
+        "path":  "public\\assets\\menu\\pizzas\\bacon-cheddar.webp",
+        "sha256":  "FDE975067580714DA7768A724F039D01EF944B20C294BCE1C7BAF2002EB0FCC9"
+    },
+    {
+        "path":  "public\\assets\\menu\\pizzas\\brasa-bbq.webp",
+        "sha256":  "006EAEFB4B0C6D7F43EE2B67E21B81234CB0045B8D9227FCABEEBA803BEA279F"
+    },
+    {
+        "path":  "public\\assets\\menu\\pizzas\\calabresa.webp",
+        "sha256":  "BD6ECC1820EC9720553950BB2E5176A5F4D1E3F888FADE19CF91FC6AA3C37265"
+    },
+    {
+        "path":  "public\\assets\\menu\\pizzas\\chocolate-morango.webp",
+        "sha256":  "DE83038D6D093259D8EA2A0F3832C4B03C677BB9E9F32E697646C2F96FB3367F"
+    },
+    {
+        "path":  "public\\assets\\menu\\pizzas\\frango-catupiry.webp",
+        "sha256":  "DCC7FAC39AB01B77D75ADCBC697E9F97F21A60CE2E16A46D70B6C5AC5B92659D"
+    },
+    {
+        "path":  "public\\assets\\menu\\pizzas\\margherita.webp",
+        "sha256":  "DFA41FC59ED51F866D60D6D95D3DA213D4A1C4D932605BB584BB019D70249889"
+    },
+    {
+        "path":  "public\\assets\\menu\\pizzas\\pepperoni.webp",
+        "sha256":  "E19208E86DD6F71F8EAD58452D07BB6FF44DB6A45E859633DFB218A88573C656"
+    },
+    {
+        "path":  "public\\assets\\menu\\pizzas\\portuguesa.webp",
+        "sha256":  "231E6186DAA7650947F71B98B4B498C52CC6EF0C154869ED11D458195B28791F"
+    },
+    {
+        "path":  "public\\assets\\menu\\pizzas\\quatro-queijos.webp",
+        "sha256":  "96080E9B5A6995075CA654656CE2E4507AEB8CD991C7E0ECA364DEE33E13686E"
+    },
+    {
+        "path":  "public\\assets\\menu\\pizzas\\vegetariana.webp",
+        "sha256":  "DAA69E74D03F4CA3D16D29B8E4AF7150681A567B89BC1D1E135F83C84FC4312E"
+    },
+    {
+        "path":  "public\\assets\\menu\\sides\\batata-cheddar-bacon.webp",
+        "sha256":  "0A8F8D3C6B89936C75F91F37D8A9613311620C42F86D2F18B833F97C2F4BBD5F"
+    },
+    {
+        "path":  "public\\assets\\menu\\sides\\batata-frita.webp",
+        "sha256":  "D1C55EEB1B4FE7850FE3CFB2B6AC40F1AB4ABCCBB026BCDBBE7074A768347B7D"
+    },
+    {
+        "path":  "public\\assets\\menu\\sides\\frango-crocante.webp",
+        "sha256":  "96079288E9C50B570F286367FBB95B314CEDA80823AFA5E9D6D800EF4A814137"
+    },
+    {
+        "path":  "public\\assets\\menu\\sides\\iscas.webp",
+        "sha256":  "C7D1B61C23AB99FF60AC5BBF6368F6BD9EC451CB1C2F6CC2F1B7FDEB36085DE8"
+    },
+    {
+        "path":  "public\\assets\\menu\\sides\\nuggets.webp",
+        "sha256":  "18E7BAD45DDBBBE3F3D4036DA5F6618771BC4496E1F1BF39A3C5909BD76151B7"
+    },
+    {
+        "path":  "public\\assets\\menu\\sides\\onion-rings.webp",
+        "sha256":  "D0796015F2E812DE9F9524F4959A899C8C306B7FFC3D8778FDE1EF020CC08AF5"
+    },
+    {
+        "path":  "public\\assets\\menu\\sides\\palitos-mozzarella.webp",
+        "sha256":  "D9F7A46EFF0F0998C412F306E32DC041B9B63A86007E34F033596B8AE36485D7"
+    },
+    {
+        "path":  "public\\assets\\restaurant\\fachada.webp",
+        "sha256":  "DC132602A0C04B7DB981B5474B6776F89E69E5607C7A2EA9C64DC213ECB8662D"
+    },
+    {
+        "path":  "public\\assets\\restaurant\\interior.webp",
+        "sha256":  "22815F7809D4141F0C7B21B12A4071E63F7FF5FF2940CE25CD762860AF39FA78"
+    },
+    {
+        "path":  "README.md",
+        "sha256":  "4BD1DD6DE04B07EBEEB3A8014829EDE3717A05749C90D695E56790941A1EBD05"
+    },
+    {
+        "path":  "render.yaml",
+        "sha256":  "DB0EB9C682C0CB0F5478DFAF507254D1BCF6AE5916CACAF09E68191AD3113DF3"
+    },
+    {
+        "path":  "scripts\\assets.mjs",
+        "sha256":  "8C3D4944ECA766F0B48BBB6BB4BD1A8A369740E63A0ADC436790854F39637EFB"
+    },
+    {
+        "path":  "src\\App.tsx",
+        "sha256":  "419952653C4A8F653A6A01E932296C7D494DCAA36DEBC557993C19A9CF2CC875"
+    },
+    {
+        "path":  "src\\components\\account\\AddressBook.tsx",
+        "sha256":  "33D855660C3B769624AAA6E550D382653B55F75A311475A5A77171CCD1D885F8"
+    },
+    {
+        "path":  "src\\components\\account\\Auth.tsx",
+        "sha256":  "6CFE42BD6AE43037E061B257B7AD3E27D4B830A6DE5EDAFCEF791B4A2DC8C201"
+    },
+    {
+        "path":  "src\\components\\account\\Fields.tsx",
+        "sha256":  "3C4279C5F63F099C3C9E57D70D4121456227B945675E97531E8C1516A496B06C"
+    },
+    {
+        "path":  "src\\components\\account\\PasswordForm.tsx",
+        "sha256":  "ACE73DC91018AC95C6E6EABCB3F17059A5BD91B0DD8D321758C2650365A034D8"
+    },
+    {
+        "path":  "src\\components\\account\\Profile.tsx",
+        "sha256":  "FD44DA74689F626977679E5AB0BB3CE790599F1723A101326AA14C13FD12FA35"
+    },
+    {
+        "path":  "src\\components\\Hero.tsx",
+        "sha256":  "3EEE4D684499D7E70F6CFEAED3475FB8A0D3BBC18B8607FB9918150269439BE4"
+    },
+    {
+        "path":  "src\\components\\Marketing.tsx",
+        "sha256":  "9CDDCBD68CEA6CB843B278F9EEA9DA8F157634491A6F9101606BA31E6EE01EA4"
+    },
+    {
+        "path":  "src\\components\\Menu.tsx",
+        "sha256":  "08D27E7A936715D1CBA9255DC4148C81AF3DF0DAC681A2167D355022AFDE8CDD"
+    },
+    {
+        "path":  "src\\components\\shop\\Cart.tsx",
+        "sha256":  "BC6527E02BD5217AC445C073B04356B6D0A2D4A05EC3AC7A517A2FB0DBA86FB4"
+    },
+    {
+        "path":  "src\\components\\shop\\Checkout.tsx",
+        "sha256":  "102B724CF70B2AC1B0D1505BF7D5F0EAC4B82D98BFF75B72750F30812B37F11E"
+    },
+    {
+        "path":  "src\\components\\shop\\Customize.tsx",
+        "sha256":  "6F90A88F88B870B07D92E31945B027AF2739263B27DA13212A5704E61490721B"
+    },
+    {
+        "path":  "src\\components\\shop\\Dialog.tsx",
+        "sha256":  "D8F8F1B06198C9C8645ED0194B8E33DFA25F119818649EF2DEA045D60961C8B7"
+    },
+    {
+        "path":  "src\\components\\shop\\Orders.tsx",
+        "sha256":  "FFAC03B93DB88499D081FD4843E370F67328F1BBFA651EF5986A5AD120D143A7"
+    },
+    {
+        "path":  "src\\data\\accounts.ts",
+        "sha256":  "962919E35B90BCB43F2DE7E4574C32DF2EF1558708F98AF0861932794F303887"
+    },
+    {
+        "path":  "src\\data\\catalog.ts",
+        "sha256":  "27743EB7A2AE7C09875076617D1EA1AD2DA7C56462604787CC759FE93BDA6195"
+    },
+    {
+        "path":  "src\\data\\commerce.ts",
+        "sha256":  "09967A0A0A63BE7F8C402A0F6A27A4D195464DD906A5A64D8F2A84E6F08845E9"
+    },
+    {
+        "path":  "src\\data\\config.ts",
+        "sha256":  "1CCC0D33FCFC5EBC8F19D1D8FEF47643554BD582DFAFFE44F7F02A1BC19F9DAE"
+    },
+    {
+        "path":  "src\\data\\customerFields.ts",
+        "sha256":  "DE14E02B51D4BA14E9DF279BA18F2B49625A210B5C343EA2DAF9B1B85373CF67"
+    },
+    {
+        "path":  "src\\data\\storage.ts",
+        "sha256":  "23EE16D63D5BAF34512F2ADE8A8CE8A898E7CD65E8CA905F75CB6F9D1BDC9834"
+    },
+    {
+        "path":  "src\\data\\useCustomerSession.ts",
+        "sha256":  "D644564756970983AAD28982C6F5040D7BEB58AD7D8156679DD9DBC36F7FE520"
+    },
+    {
+        "path":  "src\\main.tsx",
+        "sha256":  "CDA9D209C4F8A981F9E1F6F8B7F6740A33D6D550D41914FB70DC096C356F7A6F"
+    },
+    {
+        "path":  "src\\motion\\floating.ts",
+        "sha256":  "FE116E75A720379E727EA17FF0D91155F640B8A29DE2079FF018CCE11ABE0A62"
+    },
+    {
+        "path":  "src\\motion\\gsap.ts",
+        "sha256":  "14ECA6D24EE09CB321DFA5DC477F70954B9E4D039765574F22993ACBA7F6B164"
+    },
+    {
+        "path":  "src\\styles\\account.css",
+        "sha256":  "ABF809755BBCCF3471202EB6F8B1932261D1F3C207C968AF4965F51722E00733"
+    },
+    {
+        "path":  "src\\styles\\base.css",
+        "sha256":  "003656815B430DE7FED64E100FA1A5E7F0A9213A09644BE0D56DB2B959BD9B39"
+    },
+    {
+        "path":  "src\\styles\\marketing.css",
+        "sha256":  "0556FFC12441125E30082090ABD724A841CB50742D133C98C187795323808526"
+    },
+    {
+        "path":  "src\\styles\\shop.css",
+        "sha256":  "498F5D23F4FB3FDB8892AA1EF6898659D6D0B6E34BB57B6BF6371AE03726DDF4"
+    },
+    {
+        "path":  "tests\\account.mjs",
+        "sha256":  "3931B4F4D034D14549F73AA0F1DC9FF4793126AABF7D1FBD27A1039AF0416F03"
+    },
+    {
+        "path":  "tests\\browser.mjs",
+        "sha256":  "3016D2DFB6C906C691818173CDC13A3DB4AC6C0BC597631045C79A1A2A2C7728"
+    },
+    {
+        "path":  "tests\\commerce.test.ts",
+        "sha256":  "A128A692DA5899EBEB6E7801C3B1FE4880DE19C9B33CBFDEBFD06FE801DFE30C"
+    },
+    {
+        "path":  "tests\\hero-fit.mjs",
+        "sha256":  "6F679A0E9B577E1E9EE6BCED8DE8D0AAF71965F755D86B0658280E3D3D601069"
+    },
+    {
+        "path":  "tests\\motion-profile.mjs",
+        "sha256":  "92DD556C8E3D5BF0BEA4B5507FF95ED57FB557AEFCD59F55492FF77DE6BEE8B9"
+    },
+    {
+        "path":  "vite.config.ts",
+        "sha256":  "A69C92B56A0E51DCD1D702437A4F0C3A25151C78709E42B18A7D23130583C45D"
+    }
+]
